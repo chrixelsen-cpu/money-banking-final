@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="claude:search" content="貨幣銀行學期末題庫練習網站，涵蓋 Mishkin 第 14 到 17 章：中央銀行結構、貨幣供給、貨幣政策工具、策略與戰術。一次 20 題英文選擇題，可切換無翻譯、重點翻譯、全翻譯，每題附詳細中文解析，可退回上一題；重點複習有一分鐘速記、準備金市場等圖解、比較表與考點陷阱。可切換舊版、新版、新舊結合題庫與精華或全部題目。">
+<meta name="claude:search" content="貨幣銀行學期末題庫練習網站，涵蓋 Mishkin 第 14 到 17 章：中央銀行結構、貨幣供給、貨幣政策工具、策略與戰術。一次 20 題英文選擇題，可切換無翻譯、重點翻譯、全翻譯，每題附詳細中文解析，訂正時有會動的分步驟圖解，可退回上一題；重點複習有一分鐘速記、準備金市場等圖解、比較表與考點陷阱。可切換舊版、新版、新舊結合題庫與精華或全部題目。">
 <title>貨銀期末題庫練習</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap">
@@ -163,6 +163,23 @@ button:disabled{opacity:.45;cursor:not-allowed}
 
 @media (max-width:560px){.rv{padding:14px 12px}.fig{padding:10px 2px 8px;margin-inline:-4px}}
 
+.fig .bar3{fill:var(--warn-soft);stroke:var(--warn);stroke-width:1.2}
+.fig.anim{gap:8px}
+.fig .ap{transition:transform .9s cubic-bezier(.4,0,.2,1),opacity .6s ease}
+.fig.still .ap{transition:none}
+.an-title{display:flex;flex-direction:column;gap:2px;padding:0 6px}
+.an-t{font-weight:600;font-size:.95rem}
+.an-cap{min-height:3.3em;font-size:.92rem;line-height:1.6;padding:6px 10px;background:var(--surface);border:1px solid var(--line);border-radius:8px}
+.an-cap strong{color:var(--accent)}
+.an-n{color:var(--muted);font-size:.75rem;margin-right:8px}
+.an-ctl{display:flex;justify-content:space-between;align-items:center;gap:6px}
+.an-ctl button{min-height:36px;font-size:.88rem}
+.an-play{border-color:var(--accent);color:var(--accent);font-weight:600}
+.an-dots{display:flex;justify-content:center;gap:6px}
+.an-dot{width:9px;height:9px;min-height:0;padding:0;border-radius:50%;border:none;background:var(--line)}
+.an-dot.on{background:var(--accent)}
+.fig.anim svg{overflow:hidden}
+
 .changelog summary{cursor:pointer;display:flex;flex-direction:column;gap:4px;list-style-position:outside}
 .cl{margin:0;padding-left:0;list-style:none;display:flex;flex-direction:column;gap:8px}
 .cl li{display:grid;grid-template-columns:auto auto 1fr;gap:4px 10px;align-items:baseline;font-size:.88rem;line-height:1.6}
@@ -226,6 +243,7 @@ button.egg-thumb .num{position:absolute;left:6px;bottom:6px;background:var(--sur
 <script type="application/json" id="keep">{"old":{"14":[34,36,40,43,48,54,56,60,61,63,64,66,67,72,76,77,78,79,82,84,86,87,89,90,91,95,96,98,101,103,105,108,117,121,122,125,127,129,130,131,136,139,146,149,158,159,161,164,167,169],"17":[],"15":[157,158,161,162,163,165,167,168,170,174,175,177,178,179,180,181,186,187,189,190,191,193,195,196,197,199,201,203,208,209,210,214,215,216,217,218,220,222,223,227,228,232,237,238,239,240,241,247,248,254,265,267,273,276,277,281,290,294,296,303,305,307,308,310,311,314,315,316,320,321,322,323,324,326,327,328,333,340,351,365,369,370,371,377,379,381,382,383,397,402,403,418,421,422,423,424,425,427,428,429,430],"16":[118,120,121,122,123,124,126,127,128,129,130,131,134,135,157,158,160,163,176,185,189,194,195,196,197,198,199,201,202,203,206,214,220,221,222,223,224,225,228,229,232,234,235,238,241,245,246,247,248,249,250,251,252,253,255,256,257,258,260,261,263,265,266,270,275,277,280,281,282,283,284,285,287]},"new":{"14":[1,2,3,4,5,6,9,11,12,13,16,17,19,20,21,22,23,24,25,26,27,28,30,32],"17":[1,2,4,6,7,12,15,16,17,19,21,22,24,25,26,28,29,30,31,32,33,34,35,38,41,42,44,45,46,49,50,51,54,57,58,61,64,65,67,68,70],"16":[1,2,3,4,5,6,7,11,18,20,21,32,35,44,46,47,52,55,58,68,72,73,76,83,84,88,93,94,96,101,102,104,105,106,108,110,111,112,113,116,117],"15":[3,4,5,9,10,12,17,18,20,27,29,30,32,33,34,38,41,44,46,47,49,50,53,55,57,67,92,94,96,98,99,104,107,110,111,113,133,135,137,138,142,143,144,145,153,155,156]},"all":{"14":[1,2,3,4,5,6,9,11,12,13,16,17,19,20,21,22,23,24,25,26,27,28,30,32,40,43,48,54,56,60,61,64,66,67,72,76,77,78,82,84,86,87,89,90,91,95,103,105,108,117,125,129,139,146,161,169],"17":[1,2,4,6,7,12,15,16,17,19,21,22,24,25,26,28,29,30,31,32,33,34,35,38,41,42,44,45,46,49,50,51,54,57,58,61,64,65,67,68,70],"15":[3,4,5,9,10,12,17,18,20,27,29,30,32,33,34,38,41,44,46,47,49,50,53,55,57,67,92,94,96,98,99,104,107,110,111,113,133,135,137,138,142,143,144,145,153,155,156,158,162,163,165,168,170,174,175,177,179,180,181,189,190,191,193,195,196,197,199,201,203,208,209,210,216,217,228,232,237,238,239,240,254,267,273,276,277,281,296,303,308,310,314,315,320,321,322,326,370,371,377,379,381,382,383,402,403,418,421,422,423,424,425,427,428,429,430],"16":[1,2,3,4,5,6,7,11,18,20,21,32,35,44,46,47,52,55,58,68,72,73,76,83,84,88,93,94,96,101,102,104,105,106,108,110,111,112,113,116,117,118,121,123,125,127,128,130,157,158,160,163,198,214,221,228,229,238,245,246,248,249,250,251,252,255,260,261,266,275,277,280,281,282,283,284,285,287]}}</script>
 <script type="application/json" id="review">{"14":[{"key":true,"h":"一分鐘速記","items":["聯準會 1913 年成立；起因是 **1907 年恐慌**{{panic of 1907}}，設計精神是分權與制衡。","權力排序：**FOMC**／**理事會**{{Board of Governors}} ＞ 12 家**聯邦準備銀行**{{Federal Reserve Banks}} ＞ 會員銀行。權力中心在**華府**。","理事 7 人、任期 14 年；FOMC＝7 理事＋5 總裁，**紐約**總裁永遠有投票權。","ECB 是**最獨立**{{most independent}}的央行；聯準會同時有**工具獨立性**{{instrument independence}}與**目標獨立性**{{goal independence}}。","央行越獨立 → 通膨越低，而且產出波動沒有變大。"]},{"h":"美國央行的起源","items":["美國人**害怕權力集中**{{fear of centralized power}}、**不信任金融勢力**{{distrust of moneyed interests}}，所以很晚才有央行。","**第一合眾國銀行**{{First Bank of the United States}}（1791–1811）、**第二合眾國銀行**{{Second Bank of the United States}}（1816–1836）都因特許到期而結束。之後沒有**最後貸款人**{{lender of last resort}}，金融恐慌頻繁。","**1907 年恐慌**讓大眾相信需要央行 → 1913 年《聯邦準備法》成立**聯準會**{{Federal Reserve System}}，刻意設計成**分權**{{decentralized}}的結構。"],"tip":["「最古老的央行」：新版答**瑞典央行**{{Sveriges Riksbank}}（1668），舊版答**英格蘭銀行**{{Bank of England}}（1694），看題目是哪一版。"]},{"h":"聯準會的組織","fig":"org","cap":"箭頭表示人事與權力的來源；FOMC 由理事會與準備銀行總裁共同組成。","items":["**理事會**：7 人，總統提名、參議院同意，任期 14 年、不得連任（補缺者除外）；主席任期 4 年。負責設定**保證金比率**{{margin requirements}}、在法定範圍內設定準備率、實質決定貼現率。","**FOMC**：7 位理事＋5 位準備銀行總裁（紐約永久，其餘 11 家中 4 家輪流）；決定**公開市場操作**{{open market operations}}，一年開會 8 次，開會前參考**褐皮書**{{beige book}}（景氣報告）和綠皮書、藍皮書。","**聯邦準備銀行**：12 家，**半公營**{{quasi-public}}，由區內**會員銀行**{{member banks}}持股，股利上限 6%。工作包括清算支票、發行鈔券、審查銀行、實際執行貼現放款；每家有 9 位董事（A、B、C 三類各 3 位）。","**國家特許銀行**{{nationally chartered banks}}一定要加入；州特許銀行可自由選擇。1980 年 **DIDMCA** 讓所有存款機構都適用相同的準備規定，會員資格的差別因此縮小。","權力集中的過程：1933、1935 年銀行法把權力集中到理事會。主席靠**主導議程**與**對外發言**掌握影響力，但投票時只有一票，沒有否決權。"],"tip":["紐約聯準銀行特別重要：它的總裁永遠是 FOMC 投票成員，**交易室**{{trading desk}}也在這裡，負責執行公開市場操作。","法定準備率與貼現率名義上由理事會決定，但題庫常說 FOMC「實質上」也在決定，因為三者要一致。"]},{"h":"ECB 與其他國家央行","tbl":{"head":["","聯準會","歐洲央行（ECB）"],"rows":[["決策核心","理事會（7 人）","**執行董事會**{{Executive Board}}（6 人，任期 8 年）"],["貨幣政策會議","FOMC","**管理委員會**{{Governing Council}}（執行董事＋各國央行總裁）"],["地方單位","12 家聯邦準備銀行","**各國中央銀行**{{National Central Banks}}"],["獨立性來源","一般法律（國會可修法）","**馬斯垂克條約**{{Maastricht Treaty}}，修改要所有會員國同意"]]},"items":["ECB 的章程寫在條約裡，不能用一般立法修改，所以是世界上**最獨立**的央行；歐元出現前，最獨立的是**德國央行**{{Bundesbank}}與瑞士國家銀行。","**英格蘭銀行**：1997 年才取得利率決定權，通膨目標由財政大臣訂定。**日本央行**：1998 年改革後獨立性提高，但財務省對部分預算仍有否決權。**加拿大銀行**：書面上政府可下指令，實務上非常自主。"]},{"h":"央行獨立性","items":["**工具獨立性**：央行自己選擇政策工具；**目標獨立性**：央行自己設定目標。聯準會兩者都有，英格蘭銀行只有工具獨立性。","聯準會自主的來源：理事任期 14 年、收入來自自己持有的證券，不需要國會撥款。限制：國會可以**立法**{{legislation}}限制聯準會，總統可以否決這類法案，也能透過提名主席影響方向。","**支持獨立**：避免**通膨偏誤**{{inflationary bias}}與**政治景氣循環**{{political business cycle}}（選前寬鬆、選後緊縮）；政治人物短視，央行比較能重視長期；也能避免被要求替財政赤字買單。","**反對獨立**：**不民主**{{undemocratic}}，掌握這麼大權力卻不用對選民負責；獨立也不保證政策好（例如大蕭條時期），而且貨幣與財政政策難以協調。","**官僚行為理論**{{theory of bureaucratic behavior}}：機構會追求自身權力與聲望，所以聯準會會努力維護自己的獨立性，並避免和有權勢的團體正面衝突。"],"tip":["實證結論要背：央行越獨立的國家，平均通膨越低，失業與產出波動也**沒有**比較大。全球趨勢是越來越多國家讓央行更獨立。"]}],"15":[{"key":true,"h":"一分鐘速記","items":["**MB＝C＋R**＝聯準會的貨幣性負債。央行能精準控制的是 MB，不是 R。","公開市場買入 → MB 一定增加；R 是否增加，要看賣方拿現金還是存進銀行。","**簡單存款乘數**＝1/rr；**貨幣乘數** m＝(1＋c)/(rr＋e＋c)。","rr、c、e 上升都會讓乘數下降；MBn 與 BR 增加都會讓 M 增加。","大蕭條：c、e 暴增 → 乘數大跌 → MB 雖增加 20%，M1 仍跌超過 25%。"]},{"h":"參與者與聯準會資產負債表","fig":"fedbs","cap":"負債這一欄就是基礎貨幣。","items":["四個參與者：**中央銀行**{{central bank}}、**銀行**（存款機構）、**存款人**{{depositors}}、**借款人**{{borrowers}}。新版只列前三個。央行最重要。","資產：**政府證券**{{government securities}}、**貼現貸款**{{discount loans}}（加拿大版叫**對銀行墊款**{{advances}}）；兩者都會生息。負債：**流通中通貨**{{currency in circulation}}、**準備金**{{reserves}}。","**基礎貨幣**{{monetary base}}又叫**強力貨幣**{{high-powered money}}：MB＝C＋R。舊版還要加上財政部發行的硬幣。","其他項目：**在途資金**{{float}}＝託收中現金項目（資產）−延遲入帳現金項目（負債），對 MB 是**暫時**影響；**財政部存款**{{Treasury deposits}}是負債，增加時 MB 下降。"],"tip":["「哪一項是資產？」最常考：貼現貸款、證券、硬幣、託收中現金項目是**資產**；聯準會券、銀行存款、財政部存款、外國存款、延遲入帳現金項目是**負債**。"]},{"h":"聯準會如何改變基礎貨幣","fig":["omo1","omo2"],"cap":"公開市場買入 $100（向銀行買）：聯準會資產與負債同時 +100，銀行把證券換成準備金。","tbl":{"head":["交易","準備金 R","通貨 C","基礎貨幣 MB"],"rows":[["向銀行買債券 $100","+100","0","+100"],["向個人買，對方存進銀行","+100","0","+100"],["向個人買，對方兌現","0","+100","+100"],["公開市場賣出 $100","−100","0","−100"],["民眾從銀行提領現金 $100","−100","+100","0"],["貼現貸款 $100","+100","0","+100"],["財政部在聯準會的存款 +100","−100","0","−100"]]},"items":["結論：公開市場操作對 MB 的影響是確定的，對 R 的影響則不確定，所以聯準會控制 MB 比控制 R 精準。","聯準會買**任何資產**（黃金、SDR、外幣存款、電腦、藝術品）都等同公開市場買入，MB 會增加。","貼現貸款由銀行決定要不要借，聯準會無法完全控制，所以拆成 **MB＝MBn＋BR**：**非借入基礎貨幣**{{nonborrowed monetary base}} MBn 由公開市場操作完全控制；**借入準備**{{borrowed reserves}} BR 只能用貼現率間接影響。"]},{"h":"多倍存款創造","fig":"cas","cap":"每一家銀行貸出的錢，變成下一家銀行的存款。","items":["**單一銀行**最多只能貸出它的**超額準備**{{excess reserves}}：錢一貸出去就會被開支票轉到別家銀行，準備金跟著流走。","**整個銀行體系**的準備金沒有離開體系，所以可以一棒接一棒放款，這就是**多倍存款創造**{{multiple deposit creation}}。","**簡單存款乘數**{{simple deposit multiplier}}：ΔD＝(1/rr)×ΔR。rr＝10% → 10 倍；20% → 5 倍；25% → 4 倍；15% → 約 6.67 倍。","銀行用超額準備去**買證券**，效果和放款一樣，因為賣方會把錢存進銀行。"],"tip":["反推準備率：準備金 +100、存款 +500 → 乘數 5 → rr＝0.2。存款 +1000、rr＝10% → 聯準會買了 100（存款減少就是賣）。","實際準備金＝rr×D＋超額準備。例：D＝80,000、rr＝20%、超額準備 10,000 → 16,000＋10,000＝26,000。","準備率變動後求超額準備：先算總準備，再減新的法定準備。例：總準備 26,000、D＝100,000、rr 調到 25% → 26,000−25,000＝1,000。"]},{"h":"貨幣乘數","fig":"leak","cap":"兩個漏出讓實際乘數遠小於 1/rr。","items":["推導：R＝rr×D＋e×D、C＝c×D → MB＝(rr＋e＋c)×D；M＝C＋D＝(1＋c)×D → **m＝(1＋c)/(rr＋e＋c)**。","例：rr＝0.10、c＝0.40、e＝0 → m＝1.4/0.5＝2.8。rr 提高到 0.15 → 1.4/0.55≈2.55；rr 降到 0.05 → 1.4/0.45≈3.11。","例：C＝4,000 億、D＝8,000 億、rr＝10% → c＝0.5，m＝1.5/0.6＝2.5，M＝C＋D＝12,000 億。","直覺：基礎貨幣變成**存款**會被乘數放大；變成**通貨**就不會被放大。"],"tbl":{"head":["變數上升","誰決定","對 M 的影響"],"rows":[["MBn（非借入基礎貨幣）","聯準會","M ↑"],["BR（借入準備）","銀行＋聯準會","M ↑"],["rr（法定準備率）","聯準會","M ↓"],["c（通貨比率）","存款人","M ↓"],["e（超額準備比率）","銀行","M ↓"]]},"tip":["加拿大版的 **M2+** 乘數：定期存款比率、貨幣市場基金比率上升 → M2+ 乘數上升（因為它們算在 M2+ 裡面，又不必提準備）。"]},{"h":"大蕭條的教訓","items":["1930–1933 年銀行恐慌：民眾擠兌，**通貨比率**急升；銀行怕被擠兌，**超額準備比率**急升（增加超過一倍）。","c、e 同方向上升 → 乘數大跌 → MB 雖增加約 20%，M1 仍下降超過 25%，是美國史上最大跌幅。","教訓：聯準會只控制 MB，乘數一崩，貨幣供給照樣崩。這也是 2008 年後 QE 沒有引發通膨的原因（見補充 Ch15）。"]}],"16":[{"key":true,"h":"一分鐘速記","items":["準備金市場：需求在 **IOER** 變水平（地板），供給在**貼現率**變水平（天花板）。","公開市場操作、貼現率動**供給**；法定準備率、IOER 動**需求**。","交點在斜率段 → OMO 有效；交點在地板 → 只有調 IOER 有效。","最常用：公開市場操作；最少用：法定準備率（2020 年 3 月降到 0%）。","舊版題庫：降貼現率 → 供給右移 → i_ff 下降。新版：通常 i_ff 不變。"]},{"h":"準備金市場","fig":"rm","cap":"均衡的聯邦資金利率 i*_ff 一定落在 i_oer 和 i_d 之間。","items":["**聯邦資金利率**{{federal funds rate}}：銀行之間隔夜拆借準備金的利率，是政策立場的主要指標（名字裡的 federal 和政府借款無關）。","**需求**＝**法定準備**{{required reserves}}＋**超額準備**{{excess reserves}}。持有超額準備的機會成本＝i_ff−i_oer：i_ff 下降 → 機會成本下降 → 需求量上升，所以是負斜率；i_ff 跌到 i_oer 時，銀行寧可把錢存在聯準會，需求變水平。","**供給**＝**非借入準備**{{nonborrowed reserves}}（公開市場操作決定）＋**借入準備**{{borrowed reserves}}。i_ff 低於貼現率時沒人去貼現窗口借錢，供給是垂直線；i_ff 一碰到 i_d，銀行改向聯準會借，供給變水平。"]},{"h":"四大工具怎麼移動曲線","fig":["t1","t2","t3","t4"],"cap":"② 和 ④ 都只有在交點落在那條水平段上時才會影響利率。","items":["**公開市場買入**{{open market purchase}}：NBR 增加，供給右移，i_ff 下降；賣出則相反。交點已在地板時，i_ff 不變。","**調降貼現率**：只有交點在天花板上（銀行正在向窗口借款，i_ff＝i_d）時，i_ff 才會跟著下降；平常交點在垂直段，i_ff 不變。","**提高法定準備率**{{reserve requirements}}：需求右移，i_ff 上升；同時乘數下降，貨幣供給減少。","**調升 IOER**：交點在地板上時，i_ff 1:1 上升；交點在斜率段時，i_ff 不變。2008 年後準備金極多，交點長期在地板，IOER 成為升息主力。"],"tip":["例：i_ff＝3%、貼現率從 5% 降到 4% → 無影響。i_ff＝1%＝IOER、IOER 升到 2% → i_ff 升到 2%。","記法：買債＝放錢＝利率降；賣債＝收錢＝利率升。"]},{"h":"舊版題庫的模型","fig":"old","cap":"舊版沒有 IOER 地板，也沒有水平天花板。","items":["舊版：i_ff 高於貼現率後，利差越大，銀行借越多，供給曲線是**正斜率**。","所以舊版題目說：降貼現率 → 供給右移 → i_ff 下降；升貼現率 → 供給左移 → i_ff 上升。","舊版沒有 IOER：持有超額準備的機會成本就是 i_ff。"],"tip":["題目寫「Federal funds rate is above the discount rate」、「supply curve is positively sloped」，就是舊版題，照舊版模型作答。"]},{"h":"公開市場操作","items":["最重要的工具：決定基礎貨幣的變動；由**紐約聯邦準備銀行**{{Federal Reserve Bank of New York}}交易室執行，主要買賣政府公債（流動性最高、交易量最大）。","**動態性**{{dynamic}}操作：要改變準備金水準。**防禦性**{{defensive}}操作：要抵銷**在途資金**{{float}}、**財政部存款**{{Treasury deposits}}等暫時干擾。","**附買回協議**{{repurchase agreement}}＝暫時**注入**準備金；**配對買賣交易**{{matched sale-purchase transaction}}（附賣回）＝暫時**抽回**準備金。","優點：由聯準會主動發起、規模可大可小且精確、做錯了容易反向修正、可以立刻執行，沒有行政延遲。"],"tbl":{"head":["干擾","對準備金","防禦性操作"],"rows":[["天氣差，支票交換變慢 → 在途資金 ↑","↑","賣出（抽回）"],["好天氣 → 在途資金 ↓","↓","買入（注入）"],["財政部在聯準會的存款 ↑","↓","買入（注入）"],["財政部存款 ↓","↑","賣出（抽回）"],["民眾持有通貨 ↑","↓","買入（注入）"]]}},{"h":"貼現政策與最後貸款人","tbl":{"head":["新版名稱","對象","利率","舊版名稱"],"rows":[["**主要信用**{{primary credit}}","財務健全的銀行，最常見","貼現率（目標＋100 bps）","調整性信用"],["**次要信用**{{secondary credit}}","有財務問題的銀行","主要信用＋50 bps","延長性信用"],["**季節性信用**{{seasonal credit}}","度假區、農業區的小銀行","市場利率平均","季節性信用"]]},"items":["貼現率設得比 i_ff 高，是為了讓銀行優先彼此拆借、互相監督；2008 年 3 月利差曾縮到 25 bps。","最大優點：扮演**最後貸款人**{{lender of last resort}}，防止金融恐慌。成功例子：1987 年**黑色星期一**{{Black Monday}}、2001 年 911（貼現貸款約平常的 200 倍）；失敗例子：大蕭條。","代價是**道德風險**{{moral hazard}}（大到不能倒）。缺點：外界看不清貼現率變動要傳達的訊號，而且控制貨幣供給不夠精確。","舊版還考過：銀行借貼現窗口的成本（利息、接受檢查、未來被拒絕）、**道德勸說**{{moral suasion}}。"]},{"h":"法定準備率與非傳統工具","items":["法定準備率很少調整：效果太強太粗糙、會讓超額準備少的銀行出現流動性問題、頻繁變動讓銀行難以管理流動性。2020 年 3 月降到 0%。","2007–2009 年基礎貨幣大增，但大多變成超額準備，貨幣供給沒有跟著大增。準備金過多時，要升息只能調升 **IOER**。","碰到**零利率下限**{{zero lower bound}}時改用非傳統工具：流動性提供（例如 **TAF**，以競標避免污名）、大規模資產購買（買 **MBS**、長期公債）、**前瞻指引**{{forward guidance}}。","有條件的前瞻指引例子：只要失業率高於 6.5%，就維持極低利率。"]},{"h":"ECB 的工具與走廊系統","fig":"cor","cap":"上下限之間的區間就是「走廊」，政策利率被夾在中間。","items":["政策立場用**目標融資利率**{{target financing rate}}表示，實際調控的是**隔夜現金利率**{{overnight cash rate}}。","**主要再融資操作**{{main refinancing operations}}每週一次、兩週到期，用來傳達政策立場；**長期再融資操作**{{longer-term refinancing operations}}每月一次、約三個月期。","**邊際貸款利率**{{marginal lending rate}}是上限（等於聯準會的貼現率）；**存款設施利率**{{deposit facility rate}}是下限（等於 IOER）。教科書：上下限各離目標 100 bps。","**倫巴底機制**{{lombard facility}}：以固定利率無限量放款，所以隔夜利率不會高過倫巴底利率；也不會低於準備金利率。"]}],"17":[{"key":true,"h":"一分鐘速記","items":["**名目錨**解決**時間不一致性**：權衡政策想短期拉高產出，最後只換來更高通膨。","聯準會是**雙重使命**；ECB 等是**階層制使命**（物價穩定優先）。","通膨目標制五要素；**紐西蘭**1990 年最早；聯準會 2012 年採用 2%（PCE）。","準備金與利率只能二選一當操作目標；選標準：可衡量、可控制、可預測。","**泰勒法則** i＝π＋r*＋½(π−π*)＋½(缺口)；**泰勒原則**：利率升幅＞通膨升幅。"]},{"h":"物價穩定與名目錨","items":["**物價穩定**{{price stability}}＝低且穩定的通膨。通膨讓相對價格訊號模糊、長期規劃困難、造成社會衝突；**惡性通膨**{{hyperinflation}}（阿根廷、巴西、辛巴威）會摧毀經濟。","**名目錨**{{nominal anchor}}：用通膨率或貨幣供給這類名目變數綁住物價，讓通膨預期維持穩定。","**時間不一致性**{{time-inconsistency}}：**權衡政策**{{discretionary policy}}每次都想短期擴張；民眾預期到了，就先提高工資與物價，結果通膨更高、產出卻沒有增加。比喻：減肥時說「今天吃一支冰淇淋就好」。"]},{"h":"六大目標與兩種使命","items":["目標：物價穩定、**高就業**{{high employment}}、經濟成長、金融市場穩定、利率穩定、外匯市場穩定。","高就業＝**自然失業率**{{natural rate of unemployment}}（約 4%–6%），排除**摩擦性**{{frictional}}與**結構性**{{structural}}失業，不是零失業。","金融穩定：1907 年恐慌促成聯準會成立。外匯穩定：美元升值讓出口失去競爭力，貶值則推升國內通膨。","目標衝突只在**短期**：例如升息抑制通膨，可能暫時讓失業上升。**長期**沒有取捨，物價穩定有助於成長與金融穩定。"],"tbl":{"head":["","階層制使命","雙重使命"],"rows":[["代表","ECB、英格蘭、加拿大、紐西蘭","聯準會"],["內容","物價穩定優先，達成後才追求其他","最大就業與物價穩定同等重要"],["風險","變成「通膨狂」，產出大幅波動","為了產出犧牲長期通膨，回到時間不一致"]]},"tip":["只要物價穩定是「長期」首要目標，兩種使命都可行。"]},{"h":"通膨目標制","items":["五要素：① 公開宣布中期通膨數值目標；② 制度上承諾物價穩定是長期首要目標；③ **資訊包容**（不只看貨幣總計數）；④ **透明度**{{transparency}}；⑤ **問責**{{accountability}}。","**紐西蘭**{{New Zealand}} 1990 年最早（0–3%），之後是加拿大 1991 年（1–3%）、英國 1992 年（2%）。初期失業上升（加拿大曾破 10%），之後通膨與通膨預期都下降。","優點：降低時間不一致性、民眾容易懂、透明、符合民主原則（民選官員訂目標，央行負責執行），實際成效好。","缺點：訊號延遲（通膨對政策反應慢）、太僵化、可能加劇產出波動、初期經濟成長較低。反駁：實務上是**彈性通膨目標制**（受限的權衡），目標也設在零以上。"]},{"h":"聯準會策略的演進與 GFC 教訓","fig":"ait","cap":"2020 年的平均通膨目標制：過去低於 2%，之後就允許適度高於 2%。","items":["1980 年代末到 2006 年（葛林斯潘）：**隱性名目錨**{{implicit nominal anchor}}，「做就對了」（just do it）、**先發制人**{{preemptive}}；缺點是不透明、問責低、太依賴主席個人。","為什麼要先發制人：貨幣政策影響產出要 1 年以上，影響通膨要 2 年以上。","2012 年 1 月 25 日正式採用 2% 目標，以 **PCE 物價指數**{{PCE deflator}}衡量，仍保留雙重使命，屬於**彈性通膨目標制**{{flexible inflation targeting}}。","GFC 教訓：金融衝擊的影響比想像大、**零利率下限**很嚴重、危機後的清理成本很高、物價與產出穩定**不保證**金融穩定。","提高通膨目標到 4%：零下限時實質利率可以降到約 −4%；反方擔心破壞**可信度**{{credibility}}，預期一路漂高。"]},{"h":"資產價格泡沫","fig":"bub","cap":"信用驅動型泡沫會自我強化，破裂時整個循環反過來。","items":["**信用驅動型泡沫**{{credit-driven bubble}}：放款增加 → 資產價格上漲 → 擔保品與銀行資本上升 → 放更多款。破裂時去槓桿、衰退嚴重（2008 年次貸）。","**非理性繁榮**{{irrational exuberance}}泡沫：純粹靠樂觀預期推動，銀行涉入不深，比較不危險（2000 年網路泡沫）。","**葛林斯潘主義**{{Greenspan doctrine}}：泡沫很難事先辨認、升息會打到所有資產，所以不刺破，等破了再寬鬆收拾。","主防線是**總體審慎政策**{{macroprudential policy}}（直接管信用的過度冒險），貨幣政策是次防線；限制是容易受政治干預、機構很會找漏洞。"]},{"h":"戰術：操作工具與泰勒法則","fig":"chain","items":["**操作工具**{{operating instrument}}：準備金總量（NBR、基礎貨幣）或短期利率（i_ff）。貼現率不是操作工具。**中間目標**：M1、M2、長期利率。","選擇標準：**可衡量**、**可控制**、對目標的影響**可預測**。短期利率勝出：可以即時觀察、能精確控制；準備金數據約延遲兩週公布。實質利率難衡量，因為預期通膨無法直接觀察。"]},{"h":"釘準備金還是釘利率","fig":["tc1","tc2"],"cap":"準備金需求會不可預期地移動，兩個目標無法同時達成。","items":["釘住準備金：需求一移動，利率就在 i′ 與 i″ 之間波動。","釘住利率：需求一移動，聯準會就必須用公開市場操作調整準備金，讓 NBR 在 NBR′ 與 NBR″ 之間波動。"]},{"h":"泰勒法則","items":["**泰勒法則**{{Taylor rule}}：i_ff＝π＋均衡實質利率＋½(π−π*)＋½(產出缺口)。","**泰勒原則**{{Taylor principle}}：通膨上升 1 個百分點，名目利率要上升超過 1 個百分點（法則中是 1.5），實質利率才會真的上升。1970 年代沒有做到，助長了大通膨。","產出缺口項重要，是因為正的缺口是未來通膨的領先指標（菲利普曲線）；失業率低於 **NAIRU** 時通膨會上升。","不能「自動駕駛」：產出缺口與自然失業率很難估計、政策有很長的落後必須前瞻、危機需要非傳統判斷。"],"tbl":{"head":["題目","代入","答案"],"rows":[["π＝3%、r*＝2%、π*＝2%、缺口＋1%","3＋2＋½(1)＋½(1)","**6%**"],["π＝1%、r*＝2%、π*＝2%、缺口−2%","1＋2＋½(−1)＋½(−2)","**1.5%**"],["π＝2%、r*＝3%、π*＝1%、缺口＋2%","2＋3＋½(1)＋½(2)","**6.5%**"]]},"tip":["先確認題目的 r* 與 π* 是多少（課本常用 2% 與 2%），不要直接套 2%。"]}],"S15":[{"key":true,"h":"老師補充：一分鐘速記","items":["三大參與者：央行是**核心引擎**、銀行是**倍數創造的齒輪**、存款人決定**持有通貨的意願**。","MB＝MBn＋BR：MBn 聯準會完全控制；BR 由銀行決定。","m＝(1＋c)/(rr＋e＋c)；兩大漏出：c（存款人）、e（銀行）。","QE 悖論：MB 暴增，乘數崩到 ＜1，所以沒有惡性通膨。"]},{"h":"老師補充：基礎貨幣與控制權","items":["MB＝C＋R，又稱**強力貨幣**{{high-powered money}}。公開市場買入 1 億 → R 與 MB 各 +1 億。","大眾提領 1 億現金：C +1 億、R −1 億，MB 不變。所以聯準會對 MB 的控制力遠高於對 R。","MB＝**MBn**＋**BR**：MBn 由聯準會以公開市場操作完全控制；BR 由銀行決定，聯準會只能用貼現率間接影響。"]},{"h":"老師補充：乘數推導","fig":"leak","items":["單一銀行最多貸出它的**超額準備**；整個體系呈瀑布效應：100→90→81→…，加總 1,000（rr＝10%）。","**簡單存款乘數**：ΔD＝ΔR×[1＋(1−rr)＋(1−rr)²＋…]＝(1/rr)×ΔR。","推導：R＝rr×D＋e×D → MB＝(rr＋e＋c)×D；M＝(1＋c)×D → **m＝(1＋c)/(rr＋e＋c)**。","五大變數：MBn↑、BR↑ → M↑；rr↑、e↑、c↑ → M↓。"]},{"h":"老師補充：量化寬鬆悖論","fig":"qe","cap":"危機時銀行把新增的基礎貨幣幾乎都囤成超額準備。","items":["rr＝0.10、c＝0.75、e＝1.56 → m＝1.75/2.41≈0.73，遠小於簡單模型的 10。","2008–2014：MB +350%、M1 只 +100%；主因是 2008 年 10 月開始支付 **IOER**，持有超額準備的機會成本接近零，e 暴增。2020：MB +45%、M1 +29%，銀行避險囤積準備。","乘數跌幅超過 50%、甚至小於 1，所以 QE 沒有造成惡性通膨。","誰控制貨幣供給？常態下聯準會主導（提供燃料 MBn）；危機時 e 暴增，銀行等於握有「否決權」（掌控離合器 m）。"]}],"S16":[{"key":true,"h":"老師補充：一分鐘速記","items":["**走廊系統**：IOER（地板）＜ i_ff ＜ 貼現率（天花板）。","動需求：法定準備率、IOER；動供給：OMO、貼現率。","非傳統四支柱：流動性提供、大規模資產購買、前瞻指引、負利率。","QE＝擴大規模；信用寬鬆＝改變組成。"]},{"h":"老師補充：準備金市場與四大工具","fig":"cor","items":["需求地板：i_ff 跌到 **IOER** 時銀行寧可存在聯準會。供給天花板：i_ff 漲到**貼現率**時銀行改向聯準會借。兩者構成**走廊系統**{{channel (corridor) system}}。","交點在斜率段：OMO 有效；交點在地板：OMO 無效，調 IOER 才會讓 i_ff 1:1 變動。","2021 年 7 月起 IOER 改名 **IORB**（準備金餘額利率）；2020 年 3 月法定準備率降為 0%；主要信用利率自 2020 年 3 月起等於目標區間上限（教科書是 +100 bps）。"]},{"h":"老師補充：非傳統貨幣政策","items":["**TAF** 以競標決定利率，消除貼現窗口的**污名**{{stigma}}；**CPFF** 直接買商業本票；2020 年 **MLF** 買州與地方債（最高 5,000 億美元），**大街貸款計畫**買下中小企業放款的 95%，是聯準會首次大規模放款給非金融單位。","**量化寬鬆**{{quantitative easing}}擴大規模；**信用寬鬆**{{credit easing}}改變組成（針對特定市場）。資產負債表在 GFC 後擴張超過四倍，疫情期間接近 7 兆美元。","前瞻指引：依預期理論，長期利率是預期短期利率的平均，承諾長期低利率就能壓低今天的長期利率。條件式指引較有彈性但效果較弱；2003–2006 年被視為無條件承諾，後來連續 17 次各升一碼。","負利率：瑞典 2009 年首開先例，之後丹麥、ECB、瑞士、日本。風險：民眾囤積現金（2016 年日本保險箱熱賣）、銀行獲利縮水反而少放款。聯準會目前排除採用。"],"tbl":{"head":["回合","時間","內容"],"rows":[["QE1","2008 年 11 月","1.25 兆美元機構擔保 MBS"],["QE2","2010 年 11 月","6,000 億美元長期公債"],["QE3","2012 年 9 月","開放式，每月 400 億美元 MBS"],["疫情","2020 年","無上限購買"]]}},{"h":"老師補充：ECB","items":["MROs 每週、兩週到期；LTROs 每月、三個月期。ECB 由各國央行**分散執行**{{decentralized}}，聯準會由紐約聯準銀行集中執行。","教科書：邊際貸款利率＝目標＋100 bps，存款設施利率＝目標−100 bps。2024 年 3 月改革後以存款設施利率作為政策訊號；MRO 與存款利率的差距自 2024 年 9 月起縮到 15 bps。"]}],"S17":[{"key":true,"h":"老師補充：一分鐘速記","items":["時間不一致性＝減肥時吃冰淇淋；名目錨＝父母不因孩子哭鬧就妥協。","階層制風險：通膨狂；雙重使命風險：時間不一致。","總體審慎是主防線；CCyB 晴天儲糧、雨天撐傘。","泰勒法則：π＝3%、缺口＋1% → 6%；π＝1%、缺口−2% → 1.5%。"]},{"h":"老師補充：策略","items":["名目錨像父母的**行為準則**{{behavior rule}}：不因孩子哭鬧就妥協，長期反而比較好管。","通膨目標制初期多伴隨失業上升（加拿大曾破 10%）。紐西蘭 0–3%，加拿大 1–3%，英國 2%。","提高到 4% 的論點：零下限時實質利率可以降到 −4%；反方擔心破壞**可信度**{{credibility}}。","**平均通膨目標制**{{average inflation targeting}}（2020）：過去未達標，之後要補回。2025 年 8 月聯準會已取消補償機制，回到**彈性通膨目標制**{{flexible inflation targeting}}。"]},{"h":"老師補充：泡沫與總體審慎","fig":"ccyb","cap":"逆景氣循環資本緩衝依「信貸占 GDP 缺口」調整。","items":["2008 次貸是**信用驅動型泡沫**；2000 年網路泡沫是**非理性繁榮**。","**總體審慎政策**{{macroprudential policy}}是主防線，貨幣政策是次防線。限制：容易受政治干預，機構也擅長找漏洞。","**逆景氣循環資本緩衝**{{countercyclical capital buffer}}：繁榮期調高（晴天儲糧），蕭條期釋放，讓銀行能繼續放款（雨天撐傘）。","分工：個體審慎監理管個別銀行的健全；總體審慎政策管系統性風險與機構之間的回饋循環；貨幣政策管物價與產出穩定。"]},{"h":"老師補充：戰術與泰勒法則","fig":"chain","items":["傳導順序：工具 → **操作工具**{{policy instruments}}（核心節點）→ **中間目標**{{intermediate targets}}（M1、M2、利率）→ 最終目標。","短期利率勝出：即時可觀察、可精準控制、與目標連結強；準備金數據約有兩週延遲。","泰勒法則：i_ff＝π＋2%＋½(π−2%)＋½(缺口)。例：π＝3%、缺口＋1% → 3＋2＋0.5＋0.5＝6%；π＝1%、缺口−2% → 1＋2−0.5−1＝1.5%。","1970 年代利率升幅低於通膨，造成大通膨；1987 年後利率與泰勒法則吻合。不能自動駕駛：數據不完美、政策需要前瞻、危機管理複雜。"]}]}</script>
 <script type="application/json" id="figs">{"rm":"<svg viewBox=\"0 0 420 300\" role=\"img\" aria-label=\"準備金市場：需求在 IOER 變水平、供給在貼現率變水平\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ah-rm\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/><\/marker><\/defs><path d=\"M62,25 L62,270 L402,270\" class=\"ax\"/><text x=\"66.0\" y=\"19.0\" text-anchor=\"start\" class=\"tm\">i_ff<\/text><text x=\"402.0\" y=\"290.0\" text-anchor=\"end\" class=\"tm\">準備金 R<\/text><line x1=\"62.0\" y1=\"75.0\" x2=\"405.0\" y2=\"75.0\" class=\"g\"/><line x1=\"62.0\" y1=\"220.0\" x2=\"405.0\" y2=\"220.0\" class=\"g\"/><text x=\"56.0\" y=\"80.0\" text-anchor=\"end\" class=\"tb\">i_d<\/text><text x=\"56.0\" y=\"225.0\" text-anchor=\"end\" class=\"ta\">i_oer<\/text><path d=\"M90,40 L300,220 L400,220\" class=\"d\"/><text x=\"400.0\" y=\"210.0\" text-anchor=\"end\" class=\"ta\">Rᵈ<\/text><path d=\"M220,270 L220,75 L400,75\" class=\"s\"/><text x=\"400.0\" y=\"65.0\" text-anchor=\"end\" class=\"tb\">Rˢ<\/text><line x1=\"62.0\" y1=\"151.4\" x2=\"220.0\" y2=\"151.4\" class=\"g\"/><circle cx=\"220.0\" cy=\"151.4\" r=\"5\" class=\"pt\"/><text x=\"56.0\" y=\"156.4\" text-anchor=\"end\">i*_ff<\/text><text x=\"220.0\" y=\"290.0\" text-anchor=\"middle\" class=\"tm\">NBR<\/text><text x=\"310.0\" y=\"99.0\" text-anchor=\"middle\" class=\"tb\">天花板<\/text><text x=\"310.0\" y=\"117.0\" text-anchor=\"middle\" class=\"tm\">改向聯準會借<\/text><text x=\"330.0\" y=\"246.0\" text-anchor=\"middle\" class=\"ta\">地板<\/text><text x=\"330.0\" y=\"264.0\" text-anchor=\"middle\" class=\"tm\">寧可存在聯準會<\/text><\/svg>","t1":"<svg viewBox=\"0 0 290 240\" role=\"img\" aria-label=\"① 公開市場買入：供給右移 → i_ff 下降\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ah-t1\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/><\/marker><\/defs><path d=\"M46,40 L46,205 L266,205\" class=\"ax\"/><text x=\"8.0\" y=\"22.0\" text-anchor=\"start\" font-size=\"16\">① 公開市場買入<\/text><text x=\"150.0\" y=\"231.0\" text-anchor=\"middle\" class=\"tm\">供給右移 → i_ff 下降<\/text><path d=\"M61,45 L211,180 L261,180\" class=\"d\"/><path d=\"M131,205 L131,70 L261,70\" class=\"s\"/><path d=\"M171,205 L171,70 L261,70\" class=\"s n\"/><line x1=\"135.0\" y1=\"165.0\" x2=\"166.0\" y2=\"165.0\" class=\"ar\" marker-end=\"url(#ah-t1)\"/><circle cx=\"131.0\" cy=\"108.0\" r=\"5\" class=\"pt\"/><circle cx=\"171.0\" cy=\"144.0\" r=\"5\" class=\"pt2\"/><\/svg>","t2":"<svg viewBox=\"0 0 290 240\" role=\"img\" aria-label=\"② 調降貼現率：交點在垂直段 → i_ff 不變\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ah-t2\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/><\/marker><\/defs><path d=\"M46,40 L46,205 L266,205\" class=\"ax\"/><text x=\"8.0\" y=\"22.0\" text-anchor=\"start\" font-size=\"16\">② 調降貼現率<\/text><text x=\"150.0\" y=\"231.0\" text-anchor=\"middle\" class=\"tm\">交點在垂直段 → i_ff 不變<\/text><path d=\"M61,45 L211,180 L261,180\" class=\"d\"/><path d=\"M131,205 L131,65 L261,65\" class=\"s\"/><path d=\"M131,95 L261,95\" class=\"s n\"/><line x1=\"241.0\" y1=\"68.0\" x2=\"241.0\" y2=\"91.0\" class=\"ar\" marker-end=\"url(#ah-t2)\"/><text x=\"40.0\" y=\"70.0\" text-anchor=\"end\" class=\"tb\">i_d<\/text><text x=\"40.0\" y=\"100.0\" text-anchor=\"end\" class=\"tb\">i_d′<\/text><circle cx=\"131.0\" cy=\"108.0\" r=\"5\" class=\"pt\"/><\/svg>","t3":"<svg viewBox=\"0 0 290 240\" role=\"img\" aria-label=\"③ 提高法定準備率：需求右移 → i_ff 上升\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ah-t3\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/><\/marker><\/defs><path d=\"M46,40 L46,205 L266,205\" class=\"ax\"/><text x=\"8.0\" y=\"22.0\" text-anchor=\"start\" font-size=\"16\">③ 提高法定準備率<\/text><text x=\"150.0\" y=\"231.0\" text-anchor=\"middle\" class=\"tm\">需求右移 → i_ff 上升<\/text><path d=\"M51,45 L171,180 L261,180\" class=\"d\"/><path d=\"M91,45 L211,180 L261,180\" class=\"d n\"/><path d=\"M131,205 L131,60 L261,60\" class=\"s\"/><line x1=\"86.0\" y1=\"95.0\" x2=\"121.0\" y2=\"95.0\" class=\"ar\" marker-end=\"url(#ah-t3)\"/><circle cx=\"131.0\" cy=\"135.0\" r=\"5\" class=\"pt\"/><circle cx=\"131.0\" cy=\"90.0\" r=\"5\" class=\"pt2\"/><\/svg>","t4":"<svg viewBox=\"0 0 290 240\" role=\"img\" aria-label=\"④ 調升 IOER（交點在地板）：地板上移 → i_ff 1:1 上升\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ah-t4\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/><\/marker><\/defs><path d=\"M46,40 L46,205 L266,205\" class=\"ax\"/><text x=\"8.0\" y=\"22.0\" text-anchor=\"start\" font-size=\"16\">④ 調升 IOER（交點在地板）<\/text><text x=\"150.0\" y=\"231.0\" text-anchor=\"middle\" class=\"tm\">地板上移 → i_ff 1:1 上升<\/text><path d=\"M61,45 L136,175 L261,175\" class=\"d\"/><path d=\"M61,45 L114,135 L261,135\" class=\"d n\"/><path d=\"M196,205 L196,60 L261,60\" class=\"s\"/><line x1=\"241.0\" y1=\"172.0\" x2=\"241.0\" y2=\"139.0\" class=\"ar\" marker-end=\"url(#ah-t4)\"/><text x=\"40.0\" y=\"180.0\" text-anchor=\"end\" class=\"ta\">i_oer<\/text><text x=\"40.0\" y=\"140.0\" text-anchor=\"end\" class=\"ta\">i_oer′<\/text><circle cx=\"196.0\" cy=\"175.0\" r=\"5\" class=\"pt\"/><circle cx=\"196.0\" cy=\"135.0\" r=\"5\" class=\"pt2\"/><\/svg>","old":"<svg viewBox=\"0 0 420 285\" role=\"img\" aria-label=\"舊版題庫的準備金供給曲線：i_ff 高於貼現率時為正斜率\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ah-old\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/><\/marker><\/defs><path d=\"M62,25 L62,260 L402,260\" class=\"ax\"/><text x=\"66.0\" y=\"19.0\" text-anchor=\"start\" class=\"tm\">i_ff<\/text><text x=\"402.0\" y=\"280.0\" text-anchor=\"end\" class=\"tm\">R<\/text><path d=\"M100,40 L390,250\" class=\"d\"/><text x=\"392.0\" y=\"245.0\" text-anchor=\"start\" class=\"ta\">Rᵈ<\/text><path d=\"M200,260 L200,140 Q280,132 360,45\" class=\"s\"/><text x=\"364.0\" y=\"45.0\" text-anchor=\"start\" class=\"tb\">Rˢ<\/text><path d=\"M200,260 L200,175 Q300,167 395,85\" class=\"s n\"/><text x=\"380.0\" y=\"108.0\" text-anchor=\"start\" class=\"tb\">Rˢ′<\/text><line x1=\"62.0\" y1=\"140.0\" x2=\"200.0\" y2=\"140.0\" class=\"g\"/><line x1=\"62.0\" y1=\"175.0\" x2=\"200.0\" y2=\"175.0\" class=\"g\"/><text x=\"56.0\" y=\"145.0\" text-anchor=\"end\" class=\"tb\">i_d<\/text><text x=\"56.0\" y=\"180.0\" text-anchor=\"end\" class=\"tb\">i_d′<\/text><\/svg>","cor":"<svg viewBox=\"0 0 420 268\" role=\"img\" aria-label=\"走廊系統：隔夜利率被夾在上限與下限之間\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ah-cor\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/><\/marker><\/defs><rect x=\"56\" y=\"70\" width=\"354\" height=\"140\" class=\"band\"/><line x1=\"56.0\" y1=\"70.0\" x2=\"410.0\" y2=\"70.0\" class=\"s\"/><line x1=\"56.0\" y1=\"210.0\" x2=\"410.0\" y2=\"210.0\" class=\"d\"/><line x1=\"56.0\" y1=\"140.0\" x2=\"410.0\" y2=\"140.0\" class=\"g\"/><text x=\"50.0\" y=\"75.0\" text-anchor=\"end\" class=\"tb\">上限<\/text><text x=\"50.0\" y=\"215.0\" text-anchor=\"end\" class=\"ta\">下限<\/text><text x=\"50.0\" y=\"145.0\" text-anchor=\"end\">目標<\/text><polyline points=\"56,150 72,123 88,145 104,159 120,132 136,139 152,153 168,126 184,148 200,162 216,120 232,142 248,156 264,129 280,151 296,150 312,123 328,145 344,159 360,132 376,139 392,153 408,126\" class=\"wig\"/><text x=\"410.0\" y=\"24.0\" text-anchor=\"end\" class=\"tb\" font-size=\"14\">聯準會：貼現率（主要信用）<\/text><text x=\"410.0\" y=\"44.0\" text-anchor=\"end\" class=\"tb\" font-size=\"14\">ECB：邊際貸款利率<\/text><text x=\"410.0\" y=\"236.0\" text-anchor=\"end\" class=\"ta\" font-size=\"14\">聯準會：IOER／IORB<\/text><text x=\"410.0\" y=\"256.0\" text-anchor=\"end\" class=\"ta\" font-size=\"14\">ECB：存款設施利率<\/text><text x=\"62.0\" y=\"90.0\" text-anchor=\"start\" class=\"tm\">市場隔夜利率在走廊內波動<\/text><\/svg>","fedbs":"<svg viewBox=\"0 0 420 215\" role=\"img\" aria-label=\"聯準會資產負債表與基礎貨幣\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ah-fedbs\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/><\/marker><\/defs><text x=\"160.0\" y=\"24.0\" text-anchor=\"middle\" font-size=\"16\">聯準會資產負債表<\/text><line x1=\"10.0\" y1=\"34.0\" x2=\"310.0\" y2=\"34.0\" class=\"ax\"/><line x1=\"160.0\" y1=\"34.0\" x2=\"160.0\" y2=\"100.0\" class=\"ax\"/><text x=\"85.0\" y=\"54.0\" text-anchor=\"middle\" class=\"tm\">資產<\/text><text x=\"235.0\" y=\"54.0\" text-anchor=\"middle\" class=\"tm\">負債<\/text><text x=\"18.0\" y=\"80.0\" text-anchor=\"start\">政府證券<\/text><text x=\"18.0\" y=\"104.0\" text-anchor=\"start\">貼現貸款<\/text><text x=\"168.0\" y=\"80.0\" text-anchor=\"start\">流通中通貨 C<\/text><text x=\"168.0\" y=\"104.0\" text-anchor=\"start\">準備金 R<\/text><path d=\"M318,64 Q330,64 330,74 L330,84 Q330,92 340,92 Q330,92 330,100 L330,110 Q330,120 318,120\" class=\"ax\"/><text x=\"346.0\" y=\"88.0\" text-anchor=\"start\" class=\"ta\">基礎貨幣<\/text><text x=\"346.0\" y=\"108.0\" text-anchor=\"start\" class=\"ta\">MB<\/text><text x=\"10.0\" y=\"160.0\" text-anchor=\"start\" class=\"ta\" font-size=\"16\">MB＝C＋R<\/text><text x=\"10.0\" y=\"184.0\" text-anchor=\"start\" class=\"tm\">R＝在聯準會的存款＋庫存現金<\/text><text x=\"10.0\" y=\"204.0\" text-anchor=\"start\" class=\"tm\">　＝法定準備 RR＋超額準備 ER<\/text><\/svg>","omo1":"<svg viewBox=\"0 0 290 100\" role=\"img\" aria-label=\"公開市場買入：聯準會的 T 帳戶\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ah-omo1\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/><\/marker><\/defs><text x=\"145.0\" y=\"24.0\" text-anchor=\"middle\" font-size=\"16\">聯準會<\/text><line x1=\"10.0\" y1=\"34.0\" x2=\"280.0\" y2=\"34.0\" class=\"ax\"/><line x1=\"145.0\" y1=\"34.0\" x2=\"145.0\" y2=\"76.0\" class=\"ax\"/><text x=\"77.5\" y=\"54.0\" text-anchor=\"middle\" class=\"tm\">資產<\/text><text x=\"212.5\" y=\"54.0\" text-anchor=\"middle\" class=\"tm\">負債<\/text><text x=\"18.0\" y=\"80.0\" text-anchor=\"start\">證券 +100<\/text><text x=\"153.0\" y=\"80.0\" text-anchor=\"start\">準備金 +100<\/text><\/svg>","omo2":"<svg viewBox=\"0 0 290 124\" role=\"img\" aria-label=\"公開市場買入：銀行體系的 T 帳戶\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ah-omo2\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/><\/marker><\/defs><text x=\"145.0\" y=\"24.0\" text-anchor=\"middle\" font-size=\"16\">銀行體系<\/text><line x1=\"10.0\" y1=\"34.0\" x2=\"280.0\" y2=\"34.0\" class=\"ax\"/><line x1=\"145.0\" y1=\"34.0\" x2=\"145.0\" y2=\"100.0\" class=\"ax\"/><text x=\"77.5\" y=\"54.0\" text-anchor=\"middle\" class=\"tm\">資產<\/text><text x=\"212.5\" y=\"54.0\" text-anchor=\"middle\" class=\"tm\">負債<\/text><text x=\"18.0\" y=\"80.0\" text-anchor=\"start\">證券 −100<\/text><text x=\"18.0\" y=\"104.0\" text-anchor=\"start\">準備金 +100<\/text><text x=\"153.0\" y=\"80.0\" text-anchor=\"start\">（不變）<\/text><\/svg>","cas":"<svg viewBox=\"0 0 420 310\" role=\"img\" aria-label=\"多倍存款創造的瀑布效果\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ah-cas\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/><\/marker><\/defs><rect x=\"20\" y=\"50.0\" width=\"30\" height=\"150.0\" class=\"bar1\"/><text x=\"35.0\" y=\"44.0\" text-anchor=\"middle\" class=\"tm\">100<\/text><text x=\"35.0\" y=\"218.0\" text-anchor=\"middle\" class=\"tm\">A<\/text><rect x=\"58\" y=\"65.0\" width=\"30\" height=\"135.0\" class=\"bar2\"/><text x=\"73.0\" y=\"59.0\" text-anchor=\"middle\" class=\"tm\">90<\/text><text x=\"73.0\" y=\"218.0\" text-anchor=\"middle\" class=\"tm\">B<\/text><rect x=\"96\" y=\"78.5\" width=\"30\" height=\"121.5\" class=\"bar2\"/><text x=\"111.0\" y=\"72.5\" text-anchor=\"middle\" class=\"tm\">81<\/text><text x=\"111.0\" y=\"218.0\" text-anchor=\"middle\" class=\"tm\">C<\/text><rect x=\"134\" y=\"90.6\" width=\"30\" height=\"109.4\" class=\"bar2\"/><text x=\"149.0\" y=\"84.6\" text-anchor=\"middle\" class=\"tm\">73<\/text><text x=\"149.0\" y=\"218.0\" text-anchor=\"middle\" class=\"tm\">D<\/text><rect x=\"172\" y=\"101.6\" width=\"30\" height=\"98.4\" class=\"bar2\"/><text x=\"187.0\" y=\"95.6\" text-anchor=\"middle\" class=\"tm\">66<\/text><text x=\"187.0\" y=\"218.0\" text-anchor=\"middle\" class=\"tm\">E<\/text><rect x=\"210\" y=\"111.4\" width=\"30\" height=\"88.6\" class=\"bar2\"/><text x=\"225.0\" y=\"105.4\" text-anchor=\"middle\" class=\"tm\">59<\/text><text x=\"225.0\" y=\"218.0\" text-anchor=\"middle\" class=\"tm\">F<\/text><rect x=\"248\" y=\"120.3\" width=\"30\" height=\"79.7\" class=\"bar2\"/><text x=\"263.0\" y=\"114.3\" text-anchor=\"middle\" class=\"tm\">53<\/text><text x=\"263.0\" y=\"218.0\" text-anchor=\"middle\" class=\"tm\">G<\/text><rect x=\"286\" y=\"128.3\" width=\"30\" height=\"71.7\" class=\"bar2\"/><text x=\"301.0\" y=\"122.3\" text-anchor=\"middle\" class=\"tm\">48<\/text><text x=\"301.0\" y=\"218.0\" text-anchor=\"middle\" class=\"tm\">H<\/text><text x=\"326.0\" y=\"170.0\" text-anchor=\"start\" font-size=\"20\">…<\/text><text x=\"400.0\" y=\"70.0\" text-anchor=\"end\" class=\"tm\">合計<\/text><text x=\"400.0\" y=\"94.0\" text-anchor=\"end\" class=\"ta\" font-size=\"17\">ΔD＝1,000<\/text><text x=\"10.0\" y=\"250.0\" text-anchor=\"start\" class=\"tm\">rr＝10%，準備金 +100：每家留 10%，<\/text><text x=\"10.0\" y=\"270.0\" text-anchor=\"start\" class=\"tm\">貸出 90% 變成下一家的存款<\/text><text x=\"10.0\" y=\"298.0\" text-anchor=\"start\">ΔD＝ΔR×(1＋0.9＋0.9²＋…)＝ΔR／rr<\/text><\/svg>","leak":"<svg viewBox=\"0 0 420 368\" role=\"img\" aria-label=\"貨幣乘數與兩個漏出\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ah-leak\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/><\/marker><\/defs><text x=\"210.0\" y=\"24.0\" text-anchor=\"middle\" class=\"ta\" font-size=\"18\">m＝(1＋c)／(rr＋e＋c)<\/text><rect x=\"110.0\" y=\"44.0\" width=\"200\" height=\"52\" rx=\"8\" class=\"boxa\"/><text x=\"210.0\" y=\"65.9\" text-anchor=\"middle\" class=\"ta\" font-size=\"15\">基礎貨幣 MB<\/text><text x=\"210.0\" y=\"84.2\" text-anchor=\"middle\" class=\"tm\" font-size=\"13\">聯準會控制<\/text><line x1=\"210.0\" y1=\"96.0\" x2=\"210.0\" y2=\"122.0\" class=\"ar\" marker-end=\"url(#ah-leak)\"/><rect x=\"110.0\" y=\"124.0\" width=\"200\" height=\"52\" rx=\"8\" class=\"box\"/><text x=\"210.0\" y=\"145.9\" text-anchor=\"middle\" font-size=\"15\">銀行放款 → 存款<\/text><text x=\"210.0\" y=\"164.2\" text-anchor=\"middle\" class=\"tm\" font-size=\"13\">乘數放大<\/text><line x1=\"210.0\" y1=\"176.0\" x2=\"210.0\" y2=\"202.0\" class=\"ar\" marker-end=\"url(#ah-leak)\"/><rect x=\"110.0\" y=\"204.0\" width=\"200\" height=\"52\" rx=\"8\" class=\"boxa\"/><text x=\"210.0\" y=\"225.9\" text-anchor=\"middle\" class=\"ta\" font-size=\"15\">貨幣供給 M<\/text><text x=\"210.0\" y=\"244.2\" text-anchor=\"middle\" class=\"tm\" font-size=\"13\">M＝m×MB<\/text><rect x=\"4.0\" y=\"280.0\" width=\"196\" height=\"52\" rx=\"8\" class=\"boxw\"/><text x=\"102.0\" y=\"301.9\" text-anchor=\"middle\" font-size=\"15\">漏出 c：民眾抽現金<\/text><text x=\"102.0\" y=\"320.2\" text-anchor=\"middle\" class=\"tm\" font-size=\"13\">存款人決定<\/text><rect x=\"220.0\" y=\"280.0\" width=\"196\" height=\"52\" rx=\"8\" class=\"boxw\"/><text x=\"318.0\" y=\"301.9\" text-anchor=\"middle\" font-size=\"15\">漏出 e：銀行囤準備<\/text><text x=\"318.0\" y=\"320.2\" text-anchor=\"middle\" class=\"tm\" font-size=\"13\">銀行決定<\/text><path d=\"M110,150 Q40,150 40,180 L40,276\" class=\"ar\" marker-end=\"url(#ah-leak)\"/><path d=\"M310,150 Q380,150 380,180 L380,276\" class=\"ar\" marker-end=\"url(#ah-leak)\"/><text x=\"210.0\" y=\"358.0\" text-anchor=\"middle\" class=\"tm\">rr、c、e 任一上升 → 乘數下降<\/text><\/svg>","qe":"<svg viewBox=\"0 0 420 280\" role=\"img\" aria-label=\"量化寬鬆悖論：基礎貨幣與 M1 成長比較\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ah-qe\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/><\/marker><\/defs><rect x=\"40\" y=\"45.0\" width=\"56\" height=\"175.0\" class=\"bar1\"/><text x=\"68.0\" y=\"37.0\" text-anchor=\"middle\">+350%<\/text><text x=\"68.0\" y=\"240.0\" text-anchor=\"middle\" class=\"tm\">MB<\/text><rect x=\"110\" y=\"170.0\" width=\"56\" height=\"50.0\" class=\"bar2\"/><text x=\"138.0\" y=\"162.0\" text-anchor=\"middle\">+100%<\/text><text x=\"138.0\" y=\"240.0\" text-anchor=\"middle\" class=\"tm\">M1<\/text><text x=\"103.0\" y=\"266.0\" text-anchor=\"middle\" font-size=\"15\">2008–2014<\/text><rect x=\"240\" y=\"197.5\" width=\"56\" height=\"22.5\" class=\"bar1\"/><text x=\"268.0\" y=\"189.5\" text-anchor=\"middle\">+45%<\/text><text x=\"268.0\" y=\"240.0\" text-anchor=\"middle\" class=\"tm\">MB<\/text><rect x=\"310\" y=\"205.5\" width=\"56\" height=\"14.5\" class=\"bar2\"/><text x=\"338.0\" y=\"197.5\" text-anchor=\"middle\">+29%<\/text><text x=\"338.0\" y=\"240.0\" text-anchor=\"middle\" class=\"tm\">M1<\/text><text x=\"303.0\" y=\"266.0\" text-anchor=\"middle\" font-size=\"15\">2020 疫情<\/text><line x1=\"20.0\" y1=\"220.0\" x2=\"400.0\" y2=\"220.0\" class=\"ax\"/><\/svg>","org":"<svg viewBox=\"0 0 420 434\" role=\"img\" aria-label=\"聯準會的組織架構\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ah-org\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/><\/marker><\/defs><rect x=\"100.0\" y=\"8.0\" width=\"240\" height=\"44\" rx=\"8\" class=\"boxw\"/><text x=\"220.0\" y=\"35.4\" text-anchor=\"middle\" font-size=\"15\">總統提名、參議院同意<\/text><line x1=\"220.0\" y1=\"52.0\" x2=\"220.0\" y2=\"78.0\" class=\"ar\" marker-end=\"url(#ah-org)\"/><rect x=\"60.0\" y=\"80.0\" width=\"320\" height=\"62\" rx=\"8\" class=\"boxa\"/><text x=\"220.0\" y=\"106.9\" text-anchor=\"middle\" class=\"ta\" font-size=\"15\">理事會（7 人、14 年）<\/text><text x=\"220.0\" y=\"125.2\" text-anchor=\"middle\" class=\"tm\" font-size=\"13\">設保證金比率、定貼現率<\/text><line x1=\"220.0\" y1=\"142.0\" x2=\"220.0\" y2=\"168.0\" class=\"ar\" marker-end=\"url(#ah-org)\"/><rect x=\"60.0\" y=\"170.0\" width=\"320\" height=\"62\" rx=\"8\" class=\"boxa\"/><text x=\"220.0\" y=\"196.9\" text-anchor=\"middle\" class=\"ta\" font-size=\"15\">FOMC：決定公開市場操作<\/text><text x=\"220.0\" y=\"215.2\" text-anchor=\"middle\" class=\"tm\" font-size=\"13\">7 理事＋5 總裁（紐約永久投票）<\/text><line x1=\"220.0\" y1=\"288.0\" x2=\"220.0\" y2=\"234.0\" class=\"ar\" marker-end=\"url(#ah-org)\"/><rect x=\"60.0\" y=\"290.0\" width=\"320\" height=\"62\" rx=\"8\" class=\"box\"/><text x=\"220.0\" y=\"316.9\" text-anchor=\"middle\" font-size=\"15\">12 家聯邦準備銀行<\/text><text x=\"220.0\" y=\"335.2\" text-anchor=\"middle\" class=\"tm\" font-size=\"13\">半公營，會員銀行持股，股利 ≤6%<\/text><line x1=\"220.0\" y1=\"352.0\" x2=\"220.0\" y2=\"378.0\" class=\"ar\" marker-end=\"url(#ah-org)\"/><rect x=\"100.0\" y=\"380.0\" width=\"240\" height=\"46\" rx=\"8\" class=\"box\"/><text x=\"220.0\" y=\"408.4\" text-anchor=\"middle\" font-size=\"15\">會員銀行（約 1/3）<\/text><text x=\"26.0\" y=\"124.0\" text-anchor=\"middle\" class=\"tb\">權<\/text><text x=\"26.0\" y=\"144.0\" text-anchor=\"middle\" class=\"tb\">力<\/text><text x=\"26.0\" y=\"164.0\" text-anchor=\"middle\" class=\"tb\">中<\/text><text x=\"26.0\" y=\"184.0\" text-anchor=\"middle\" class=\"tb\">心<\/text><path d=\"M44,84 L44,228\" class=\"s\"/><\/svg>","chain":"<svg viewBox=\"0 0 300 290\" role=\"img\" aria-label=\"貨幣政策的傳導順序\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ah-chain\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/><\/marker><\/defs><rect x=\"10.0\" y=\"6.0\" width=\"280\" height=\"54\" rx=\"8\" class=\"box\"/><text x=\"150.0\" y=\"28.9\" text-anchor=\"middle\" font-size=\"15\">政策工具<\/text><text x=\"150.0\" y=\"47.2\" text-anchor=\"middle\" class=\"tm\" font-size=\"13\">OMO、貼現、準備率<\/text><line x1=\"150.0\" y1=\"60.0\" x2=\"150.0\" y2=\"78.0\" class=\"ar\" marker-end=\"url(#ah-chain)\"/><rect x=\"10.0\" y=\"80.0\" width=\"280\" height=\"54\" rx=\"8\" class=\"boxa\"/><text x=\"150.0\" y=\"102.9\" text-anchor=\"middle\" class=\"ta\" font-size=\"15\">操作工具<\/text><text x=\"150.0\" y=\"121.2\" text-anchor=\"middle\" class=\"tm\" font-size=\"13\">準備金總量 或 i_ff<\/text><line x1=\"150.0\" y1=\"134.0\" x2=\"150.0\" y2=\"152.0\" class=\"ar\" marker-end=\"url(#ah-chain)\"/><rect x=\"10.0\" y=\"154.0\" width=\"280\" height=\"54\" rx=\"8\" class=\"box\"/><text x=\"150.0\" y=\"176.9\" text-anchor=\"middle\" font-size=\"15\">中間目標<\/text><text x=\"150.0\" y=\"195.2\" text-anchor=\"middle\" class=\"tm\" font-size=\"13\">M1、M2、長期利率<\/text><line x1=\"150.0\" y1=\"208.0\" x2=\"150.0\" y2=\"226.0\" class=\"ar\" marker-end=\"url(#ah-chain)\"/><rect x=\"10.0\" y=\"228.0\" width=\"280\" height=\"54\" rx=\"8\" class=\"boxa\"/><text x=\"150.0\" y=\"250.9\" text-anchor=\"middle\" class=\"ta\" font-size=\"15\">最終目標<\/text><text x=\"150.0\" y=\"269.2\" text-anchor=\"middle\" class=\"tm\" font-size=\"13\">物價穩定、高就業<\/text><\/svg>","tc1":"<svg viewBox=\"0 0 290 290\" role=\"img\" aria-label=\"釘住準備金時利率會波動\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ah-tc1\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/><\/marker><\/defs><path d=\"M46,40 L46,230 L271,230\" class=\"ax\"/><text x=\"8.0\" y=\"22.0\" text-anchor=\"start\" font-size=\"16\">① 釘住準備金 NBR*<\/text><path d=\"M66,60 L246,220\" class=\"d\"/><path d=\"M106,50 L271,192\" class=\"d n\"/><path d=\"M51,82 L201,225\" class=\"d n\"/><text x=\"271.0\" y=\"184.0\" text-anchor=\"end\" class=\"ta\">Rᵈ″<\/text><text x=\"206.0\" y=\"218.0\" text-anchor=\"start\" class=\"ta\">Rᵈ′<\/text><line x1=\"161.0\" y1=\"40.0\" x2=\"161.0\" y2=\"230.0\" class=\"s\"/><text x=\"161.0\" y=\"250.0\" text-anchor=\"middle\" class=\"tb\">NBR*<\/text><line x1=\"46.0\" y1=\"97.3\" x2=\"161.0\" y2=\"97.3\" class=\"g\"/><line x1=\"46.0\" y1=\"186.9\" x2=\"161.0\" y2=\"186.9\" class=\"g\"/><text x=\"40.0\" y=\"102.3\" text-anchor=\"end\" class=\"tb\">i″<\/text><text x=\"40.0\" y=\"191.9\" text-anchor=\"end\" class=\"tb\">i′<\/text><circle cx=\"161.0\" cy=\"97.3\" r=\"5\" class=\"pt2\"/><circle cx=\"161.0\" cy=\"186.9\" r=\"5\" class=\"pt2\"/><text x=\"150.0\" y=\"278.0\" text-anchor=\"middle\" class=\"tm\">利率在 i′ 與 i″ 之間波動<\/text><\/svg>","tc2":"<svg viewBox=\"0 0 290 290\" role=\"img\" aria-label=\"釘住利率時準備金會波動\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ah-tc2\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/><\/marker><\/defs><path d=\"M46,40 L46,230 L271,230\" class=\"ax\"/><text x=\"8.0\" y=\"22.0\" text-anchor=\"start\" font-size=\"16\">② 釘住利率 i*<\/text><path d=\"M66,60 L246,220\" class=\"d\"/><path d=\"M106,50 L271,192\" class=\"d n\"/><path d=\"M51,82 L201,225\" class=\"d n\"/><text x=\"271.0\" y=\"184.0\" text-anchor=\"end\" class=\"ta\">Rᵈ″<\/text><text x=\"206.0\" y=\"218.0\" text-anchor=\"start\" class=\"ta\">Rᵈ′<\/text><line x1=\"46.0\" y1=\"110.0\" x2=\"271.0\" y2=\"110.0\" class=\"s\"/><text x=\"40.0\" y=\"115.0\" text-anchor=\"end\" class=\"tb\">i*<\/text><line x1=\"80.4\" y1=\"110.0\" x2=\"80.4\" y2=\"230.0\" class=\"g\"/><line x1=\"175.7\" y1=\"110.0\" x2=\"175.7\" y2=\"230.0\" class=\"g\"/><circle cx=\"175.7\" cy=\"110.0\" r=\"5\" class=\"pt2\"/><circle cx=\"80.4\" cy=\"110.0\" r=\"5\" class=\"pt2\"/><text x=\"80.4\" y=\"250.0\" text-anchor=\"middle\" class=\"tm\">NBR′<\/text><text x=\"175.7\" y=\"250.0\" text-anchor=\"middle\" class=\"tm\">NBR″<\/text><text x=\"150.0\" y=\"278.0\" text-anchor=\"middle\" class=\"tm\">準備金在 NBR′ 與 NBR″ 之間波動<\/text><\/svg>","bub":"<svg viewBox=\"0 0 420 300\" role=\"img\" aria-label=\"信用驅動型泡沫的回饋循環\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ah-bub\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/><\/marker><\/defs><rect x=\"135.0\" y=\"8.0\" width=\"150\" height=\"44\" rx=\"8\" class=\"boxa\"/><text x=\"210.0\" y=\"35.4\" text-anchor=\"middle\" class=\"ta\" font-size=\"15\">放款增加<\/text><rect x=\"255.0\" y=\"128.0\" width=\"150\" height=\"44\" rx=\"8\" class=\"box\"/><text x=\"330.0\" y=\"155.4\" text-anchor=\"middle\" font-size=\"15\">資產價格上漲<\/text><rect x=\"100.0\" y=\"248.0\" width=\"220\" height=\"44\" rx=\"8\" class=\"boxa\"/><text x=\"210.0\" y=\"275.4\" text-anchor=\"middle\" class=\"ta\" font-size=\"15\">擔保品與銀行資本上升<\/text><rect x=\"15.0\" y=\"128.0\" width=\"150\" height=\"44\" rx=\"8\" class=\"box\"/><text x=\"90.0\" y=\"155.4\" text-anchor=\"middle\" font-size=\"15\">銀行更敢放款<\/text><path d=\"M286,30 Q340,30 340,124\" class=\"ar\" marker-end=\"url(#ah-bub)\"/><path d=\"M340,174 Q340,270 322,270\" class=\"ar\" marker-end=\"url(#ah-bub)\"/><path d=\"M98,270 Q80,270 80,176\" class=\"ar\" marker-end=\"url(#ah-bub)\"/><path d=\"M80,126 Q80,30 134,30\" class=\"ar\" marker-end=\"url(#ah-bub)\"/><text x=\"210.0\" y=\"214.0\" text-anchor=\"middle\" class=\"tm\">破裂時整個循環反向：去槓桿<\/text><text x=\"210.0\" y=\"96.0\" text-anchor=\"middle\" class=\"tb\" font-size=\"16\">信用驅動型<\/text><text x=\"210.0\" y=\"116.0\" text-anchor=\"middle\" class=\"tb\" font-size=\"16\">泡沫<\/text><\/svg>","ait":"<svg viewBox=\"0 0 420 225\" role=\"img\" aria-label=\"平均通膨目標制示意\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ah-ait\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/><\/marker><\/defs><path d=\"M50,25 L50,200 L405,200\" class=\"ax\"/><text x=\"54.0\" y=\"19.0\" text-anchor=\"start\" class=\"tm\">通膨 π<\/text><text x=\"405.0\" y=\"220.0\" text-anchor=\"end\" class=\"tm\">時間<\/text><line x1=\"50.0\" y1=\"105.0\" x2=\"410.0\" y2=\"105.0\" class=\"g\"/><text x=\"44.0\" y=\"110.0\" text-anchor=\"end\">2%<\/text><path d=\"M50,105 L50,147 C 120,163 170,153 225,115 L225,105 Z\" class=\"fillb\"/><path d=\"M225,105 L225,115 S 300,57 350,73 S 395,100 410,105 Z\" class=\"filla\"/><path d=\"M50,147 C 120,163 170,153 225,115 S 300,57 350,73 S 395,100 410,105\" class=\"d\"/><text x=\"135.0\" y=\"133.0\" text-anchor=\"middle\" class=\"tb\">過去低於 2%<\/text><text x=\"320.0\" y=\"53.0\" text-anchor=\"middle\" class=\"ta\">之後適度高於 2%<\/text><\/svg>","ccyb":"<svg viewBox=\"0 0 420 240\" role=\"img\" aria-label=\"逆景氣循環資本緩衝\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ah-ccyb\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"ahd\"/><\/marker><\/defs><path d=\"M30,30 L30,210 L405,210\" class=\"ax\"/><text x=\"34.0\" y=\"24.0\" text-anchor=\"start\" class=\"tm\"><\/text><text x=\"405.0\" y=\"230.0\" text-anchor=\"end\" class=\"tm\">時間<\/text><path d=\"M30,140 C 110,130 160,55 215,50 S 275,140 305,160 S 380,130 405,120\" class=\"d\"/><path d=\"M30,188 L 140,188 L 155,158 L 245,158 L 260,188 L 405,188\" class=\"s\"/><text x=\"215.0\" y=\"42.0\" text-anchor=\"middle\" class=\"ta\">信貸／GDP 缺口<\/text><text x=\"200.0\" y=\"150.0\" text-anchor=\"middle\" class=\"tb\">繁榮：緩衝調高<\/text><text x=\"330.0\" y=\"206.0\" text-anchor=\"middle\" class=\"tb\">蕭條：釋放<\/text><\/svg>"}</script>
+<script type="application/json" id="anim">{"15-17":{"t":"base","dR":1,"dC":0,"ev":"buy_bank"},"15-20":{"t":"base","dR":-1,"dC":0,"ev":"sell"},"15-21":{"t":"base","dR":1,"dC":0,"ev":"buy_bank"},"15-22":{"t":"base","dR":-1,"dC":0,"ev":"sell"},"15-24":{"t":"base","dR":1,"dC":0,"ev":"buy_bank"},"15-25":{"t":"base","dR":-1,"dC":0,"ev":"sell"},"15-27":{"t":"base","dR":1,"dC":0,"ev":"buy_both"},"15-28":{"t":"base","dR":1,"dC":0,"ev":"buy_both"},"15-30":{"t":"base","dR":0,"dC":1,"ev":"buy_cash"},"15-32":{"t":"base","dR":1,"dC":0,"ev":"buy_bank"},"15-34":{"t":"base","dR":-1,"dC":1,"ev":"withdraw"},"15-35":{"t":"base","dR":1,"dC":-1,"ev":"deposit"},"15-36":{"t":"base","dR":1,"dC":0,"ev":"loan"},"15-37":{"t":"base","dR":-1,"dC":0,"ev":"repay"},"15-38":{"t":"base","dR":1,"dC":0,"ev":"loan"},"15-40":{"t":"base","dR":1,"dC":0,"ev":"loan"},"15-50":{"t":"base","dR":1,"dC":0,"ev":"buy_bank"},"15-51":{"t":"cas","rr":0.1,"dR":100,"s":1,"ex":1},"15-99":{"t":"mult","v":"c","d":1},"15-134":{"t":"base","dR":1,"dC":0,"ev":"loan"},"15-135":{"t":"base","dR":1,"dC":0,"ev":"loan"},"15-145":{"t":"mult","v":"c","d":1},"15-146":{"t":"mult","v":"c","d":-1},"15-147":{"t":"mult","v":"rr","d":1},"15-151":{"t":"mult","v":"e","d":1},"15-210":{"t":"base","dR":1,"dC":0,"ev":"buy_bank"},"15-212":{"t":"base","dR":1,"dC":0,"ev":"buy_bank"},"15-214":{"t":"base","dR":1,"dC":0,"ev":"buy_bank"},"15-215":{"t":"base","dR":-1,"dC":0,"ev":"sell"},"15-216":{"t":"base","dR":1,"dC":0,"ev":"buy_both"},"15-220":{"t":"base","dR":1,"dC":0,"ev":"buy_both"},"15-221":{"t":"base","dR":1,"dC":0,"ev":"buy_both"},"15-222":{"t":"base","dR":1,"dC":0,"ev":"buy_both"},"15-223":{"t":"base","dR":0,"dC":1,"ev":"buy_cash"},"15-224":{"t":"base","dR":0,"dC":1,"ev":"buy_cash"},"15-225":{"t":"base","dR":0,"dC":1,"ev":"buy_cash"},"15-227":{"t":"base","dR":1,"dC":0,"ev":"buy_bank"},"15-228":{"t":"base","dR":-1,"dC":0,"ev":"sell"},"15-230":{"t":"base","dR":-1,"dC":0,"ev":"sell"},"15-241":{"t":"base","dR":-1,"dC":1,"ev":"withdraw"},"15-242":{"t":"base","dR":1,"dC":-1,"ev":"deposit"},"15-243":{"t":"base","dR":-1,"dC":1,"ev":"withdraw"},"15-244":{"t":"base","dR":1,"dC":-1,"ev":"deposit"},"15-245":{"t":"base","dR":1,"dC":0,"ev":"loan"},"15-246":{"t":"base","dR":-1,"dC":0,"ev":"repay"},"15-247":{"t":"base","dR":1,"dC":0,"ev":"loan"},"15-249":{"t":"base","dR":1,"dC":0,"ev":"loan"},"15-251":{"t":"base","dR":1,"dC":0,"ev":"loan"},"15-265":{"t":"base","dR":1,"dC":0,"ev":"loan"},"15-280":{"t":"base","dR":-1,"dC":0,"ev":"sell"},"15-315":{"t":"base","dR":1,"dC":0,"ev":"buy_bank"},"15-316":{"t":"cas","rr":0.1,"dR":100,"s":1,"ex":1},"15-317":{"t":"cas","rr":0.1,"dR":100,"s":1,"ex":1},"15-318":{"t":"base","dR":1,"dC":0,"ev":"loan"},"15-319":{"t":"cas","rr":0.1,"dR":100,"s":1,"ex":1},"15-329":{"t":"cas","rr":0.1,"dR":100,"s":1},"15-330":{"t":"cas","rr":0.15,"dR":100,"s":1},"15-331":{"t":"cas","rr":0.2,"dR":100,"s":1},"15-332":{"t":"cas","rr":0.25,"dR":100,"s":1},"15-337":{"t":"cas","rr":0.2,"dR":100.0,"s":1},"15-338":{"t":"cas","rr":0.1,"dR":100.0,"s":1},"15-340":{"t":"cas","rr":0.2,"dR":200.0,"s":1},"15-341":{"t":"cas","rr":0.1,"dR":100.0,"s":1},"15-342":{"t":"cas","rr":0.2,"dR":200.0,"s":-1},"15-343":{"t":"cas","rr":0.1,"dR":100.0,"s":-1},"15-344":{"t":"cas","rr":0.1,"dR":50.0,"s":-1},"15-345":{"t":"cas","rr":0.2,"dR":100.0,"s":-1},"15-373":{"t":"mult","v":"c","d":-1},"15-374":{"t":"mult","v":"c","d":-1},"15-375":{"t":"mult","v":"c","d":-1},"15-376":{"t":"mult","v":"c","d":-1},"15-419":{"t":"base","dR":1,"dC":0,"ev":"buy_bank"},"15-421":{"t":"base","dR":1,"dC":0,"ev":"buy_bank"},"15-422":{"t":"base","dR":1,"dC":0,"ev":"buy_bank"},"15-424":{"t":"base","dR":1,"dC":0,"ev":"buy_bank"},"16-12":{"t":"omo","d":1,"floor":false},"16-13":{"t":"omo","d":1,"floor":false},"16-14":{"t":"omo","d":-1,"floor":false},"16-15":{"t":"omo","d":-1,"floor":false},"16-16":{"t":"disc","d":-1,"ceil":false},"16-18":{"t":"disc","d":-1,"ceil":false},"16-20":{"t":"disc","d":-1,"ceil":true},"16-22":{"t":"disc","d":1,"ceil":false},"16-24":{"t":"disc","d":-1,"ceil":true},"16-26":{"t":"disc","d":1,"ceil":true},"16-30":{"t":"disc","d":1,"ceil":true},"16-33":{"t":"disc","d":-1,"ceil":false},"16-34":{"t":"disc","d":1,"ceil":false},"16-35":{"t":"rr","d":1},"16-36":{"t":"rr","d":1},"16-37":{"t":"rr","d":1},"16-38":{"t":"rr","d":1},"16-39":{"t":"rr","d":1},"16-40":{"t":"rr","d":-1},"16-41":{"t":"rr","d":-1},"16-42":{"t":"rr","d":-1},"16-43":{"t":"rr","d":-1},"16-47":{"t":"base","dR":1,"dC":0,"ev":"buy_bank"},"16-48":{"t":"base","dR":1,"dC":0,"ev":"buy_bank"},"16-57":{"t":"def","ev":"float","d":-1},"16-58":{"t":"def","ev":"float","d":1},"16-59":{"t":"def","ev":"float","d":-1},"16-60":{"t":"def","ev":"float","d":1},"16-61":{"t":"def","ev":"float","d":-1},"16-62":{"t":"def","ev":"float","d":1},"16-63":{"t":"def","ev":"float","d":-1},"16-64":{"t":"def","ev":"treasury","d":1},"16-65":{"t":"def","ev":"treasury","d":1},"16-66":{"t":"def","ev":"treasury","d":-1},"16-67":{"t":"def","ev":"treasury","d":-1},"16-68":{"t":"def","ev":"currency","d":1},"16-69":{"t":"def","ev":"currency","d":-1},"16-73":{"t":"def","ev":"float","d":1},"16-131":{"t":"omo","d":1,"floor":false},"16-135":{"t":"omo","d":1,"floor":false},"16-137":{"t":"omo","d":1,"floor":false},"16-141":{"t":"omo","d":-1,"floor":false},"16-142":{"t":"omo","d":-1,"floor":false},"16-144":{"t":"omo","d":-1,"floor":false},"16-145":{"t":"discOld","d":-1,"ceil":false},"16-146":{"t":"discOld","d":-1,"ceil":false},"16-147":{"t":"discOld","d":-1,"ceil":false},"16-149":{"t":"discOld","d":-1,"ceil":false},"16-150":{"t":"discOld","d":-1,"ceil":false},"16-151":{"t":"discOld","d":1,"ceil":false},"16-152":{"t":"discOld","d":1,"ceil":false},"16-153":{"t":"discOld","d":1,"ceil":false},"16-154":{"t":"discOld","d":1,"ceil":false},"16-156":{"t":"discOld","d":1,"ceil":false},"16-157":{"t":"discOld","d":-1,"ceil":false},"16-158":{"t":"discOld","d":1,"ceil":false},"16-159":{"t":"discOld","d":1,"ceil":false},"16-161":{"t":"rr","d":1},"16-162":{"t":"rr","d":-1},"16-163":{"t":"discOld","d":1,"ceil":false},"16-164":{"t":"rr","d":1},"16-165":{"t":"rr","d":1},"16-166":{"t":"rr","d":1},"16-167":{"t":"rr","d":1},"16-168":{"t":"rr","d":1},"16-170":{"t":"rr","d":-1},"16-171":{"t":"rr","d":-1},"16-172":{"t":"rr","d":-1},"16-173":{"t":"rr","d":-1},"16-175":{"t":"rr","d":-1},"16-179":{"t":"base","dR":1,"dC":0,"ev":"buy_bank"},"16-180":{"t":"base","dR":1,"dC":0,"ev":"buy_bank"},"16-181":{"t":"base","dR":1,"dC":0,"ev":"buy_bank"},"16-182":{"t":"base","dR":1,"dC":0,"ev":"buy_bank"},"16-183":{"t":"base","dR":1,"dC":0,"ev":"buy_bank"},"16-184":{"t":"base","dR":1,"dC":0,"ev":"buy_bank"},"16-188":{"t":"base","dR":1,"dC":0,"ev":"buy_bank"},"16-201":{"t":"def","ev":"float","d":-1},"16-202":{"t":"def","ev":"float","d":1},"16-203":{"t":"def","ev":"float","d":-1},"16-204":{"t":"def","ev":"float","d":1},"16-205":{"t":"def","ev":"float","d":-1},"16-206":{"t":"def","ev":"float","d":1},"16-207":{"t":"def","ev":"float","d":-1},"16-208":{"t":"def","ev":"float","d":1},"16-209":{"t":"def","ev":"float","d":-1},"16-210":{"t":"def","ev":"treasury","d":1},"16-211":{"t":"def","ev":"treasury","d":1},"16-212":{"t":"def","ev":"treasury","d":-1},"16-213":{"t":"def","ev":"treasury","d":-1},"16-214":{"t":"def","ev":"treasury","d":-1},"16-215":{"t":"def","ev":"treasury","d":1},"16-218":{"t":"def","ev":"treasury","d":-1},"16-219":{"t":"def","ev":"treasury","d":1},"16-220":{"t":"def","ev":"currency","d":1},"16-221":{"t":"def","ev":"currency","d":-1},"16-225":{"t":"def","ev":"float","d":1},"17-58":{"t":"tc","w":"rate"},"17-65":{"t":"taylor","pi":2,"r":3,"pt":1,"gap":2},"17-66":{"t":"taylor","pi":0,"r":2,"pt":2,"gap":0},"17-67":{"t":"tprin"},"17-68":{"t":"tprin"},"S15-3":{"t":"base","dR":1,"dC":0,"ev":"buy_bank"},"S15-4":{"t":"base","dR":-1,"dC":1,"ev":"withdraw"},"S15-7":{"t":"cas","rr":0.1,"dR":100.0,"s":1},"S15-8":{"t":"cas","rr":0.2,"dR":50.0,"s":1},"S15-9":{"t":"base","dR":1,"dC":0,"ev":"buy_bank"},"S15-10":{"t":"mult","v":"e","d":-1},"S16-7":{"t":"omo","d":1,"floor":false},"S16-8":{"t":"omo","d":1,"floor":true},"S16-9":{"t":"disc","d":-1,"ceil":false},"S16-10":{"t":"disc","d":-1,"ceil":true},"S16-11":{"t":"rr","d":1},"S16-12":{"t":"ioer","d":1,"floor":false},"S16-13":{"t":"ioer","d":1,"floor":true},"S17-28":{"t":"tc","w":"both"},"S17-29":{"t":"tc","w":"nbr"},"S17-30":{"t":"tc","w":"rate"},"S17-31":{"t":"tc","w":"nbr"},"S17-32":{"t":"taylor","pi":3,"r":2,"pt":2,"gap":1},"S17-33":{"t":"taylor","pi":1,"r":2,"pt":2,"gap":-2},"S17-34":{"t":"tprin"}}</script>
 <script>
 "use strict";
 const QB = JSON.parse(document.getElementById("qb").textContent);
@@ -404,7 +422,369 @@ function explanationBox(ch, n, chosen){
   }).catch(e => {
     t.textContent = e && e.code === "rate_limited" ? "解析請求太頻繁，稍等一下再重新整理這題。" : `正解是 (${L[Q(ch,n).a]})。這次解析沒有產生成功，稍後在訂正本再看一次。`;
   });
+  const an = animFor(ch, n);
+  return an ? el("div",{class:"exp-wrap"}, box, an) : box;
+}
+
+/* ---------- step-by-step animated diagrams for explanations ---------- */
+const ANIM = JSON.parse(document.getElementById("anim").textContent);
+const SVGNS = "http://www.w3.org/2000/svg";
+function sv(tag, a, ...kids){ const e = document.createElementNS(SVGNS, tag); for (const k in (a||{})) if (a[k] != null) e.setAttribute(k, a[k]); kids.flat().forEach(c => { if (c != null) e.append(typeof c === "string" ? document.createTextNode(c) : c); }); return e; }
+const stx = (x, y, s, cls, anchor, size) => sv("text", {x, y, class: cls || null, "text-anchor": anchor || "start", "font-size": size || null}, s);
+const sln = (x1, y1, x2, y2, cls) => sv("line", {x1, y1, x2, y2, class: cls});
+const spath = (d, cls) => sv("path", {d, class: cls});
+const sdot = (x, y, hollow) => sv("circle", {cx: x, cy: y, r: 5.5, class: hollow ? "pt2" : "pt"});
+const REDUCED = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+const fmt = v => { const r = Math.round(v * 100) / 100; return (Math.abs(r - Math.round(r)) < 1e-9 ? Math.round(r) : r).toLocaleString("en-US"); };
+
+/* A spec is {w, h, svg:[...nodes], parts:{id:node}, init:{id:state}, steps:[{cap, on:{id:state}}]}
+   state = {o: opacity, x, y: translate, s: scaleY, t: text}. States accumulate from step 0 to the current step. */
+function runAnim(spec, title){
+  const svgEl = sv("svg", {viewBox: `0 0 ${spec.w} ${spec.h}`, role: "img", "aria-label": title}, spec.svg);
+  const cap = el("div", {class: "an-cap", "aria-live": "polite"});
+  const dots = el("div", {class: "an-dots"});
+  let i = 0, timer = null;
+  const n = spec.steps.length;
+  const prev = el("button", {type: "button", class: "ghost", text: "← 上一步", onclick: () => { stop(); go(i - 1); }});
+  const next = el("button", {type: "button", class: "ghost", text: "下一步 →", onclick: () => { stop(); go(i + 1); }});
+  const play = el("button", {type: "button", class: "an-play", text: "▶ 播放", onclick: () => timer ? stop() : start()});
+  const dotEls = spec.steps.map((_, k) => { const d = el("button", {type: "button", class: "an-dot", "aria-label": `第 ${k + 1} 步`, onclick: () => { stop(); go(k); }}); dots.append(d); return d; });
+  function apply(k){
+    const st = {};
+    for (const id in spec.init) st[id] = Object.assign({}, spec.init[id]);
+    for (let j = 0; j <= k; j++) for (const id in (spec.steps[j].on || {})) st[id] = Object.assign(st[id] || {}, spec.steps[j].on[id]);
+    for (const id in spec.parts){
+      const p = spec.parts[id], s = st[id] || {};
+      p.style.opacity = s.o == null ? 1 : s.o;
+      const tr = [];
+      if (s.x || s.y) tr.push(`translate(${s.x || 0}px,${s.y || 0}px)`);
+      if (s.s != null) tr.push(`scaleY(${s.s})`);
+      p.style.transform = tr.join(" ");
+      if (s.t != null) p.textContent = s.t;
+    }
+    cap.replaceChildren(el("span", {class: "an-n num", text: `${k + 1}/${n}`}), richText(spec.steps[k].cap));
+    dotEls.forEach((d, j) => d.classList.toggle("on", j === k));
+    prev.disabled = k === 0; next.disabled = k === n - 1;
+  }
+  function go(k){ i = Math.max(0, Math.min(n - 1, k)); apply(i); }
+  function start(){ if (i >= n - 1) go(0); play.textContent = "❚❚ 暫停"; timer = setInterval(() => { if (i >= n - 1) stop(); else go(i + 1); }, 2300); }
+  function stop(){ clearInterval(timer); timer = null; play.textContent = "▶ 播放"; }
+  const box = el("figure", {class: "fig anim" + (REDUCED ? " still" : "")},
+    el("div", {class: "an-title"}, el("span", {class: "label", text: "圖解・一步一步看"}), el("span", {class: "an-t", text: title})),
+    svgEl, cap, el("div", {class: "an-ctl"}, prev, play, next), dots);
+  go(0);
+  if (!REDUCED && "IntersectionObserver" in window){
+    const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)){ io.disconnect(); setTimeout(start, 600); } }, {threshold: .6});
+    setTimeout(() => io.observe(box), 50);
+  }
   return box;
+}
+function part(spec, id, node, init){ node.classList.add("ap"); spec.parts[id] = node; if (init) spec.init[id] = init; return node; }
+
+/* ---------- reserve market ---------- */
+const RM = {ox: 52, oy: 215, R: 330, top: 22, yd: 60, yo: 180, k: .85, x0: 70, y0: 30};
+const dY = x => RM.y0 + (x - RM.x0) * RM.k;                // demand height on the sloped part
+const dX = y => RM.x0 + (y - RM.y0) / RM.k;
+function rmAxes(nodes){
+  nodes.push(spath(`M${RM.ox},${RM.top} L${RM.ox},${RM.oy} L${RM.R},${RM.oy}`, "ax"), stx(RM.ox + 4, RM.top - 6, "i_ff", "tm"), stx(RM.R, RM.oy + 20, "準備金 R", "tm", "end"));
+}
+const demandPath = (dx, floorY) => { const fy = floorY == null ? RM.yo : floorY; return `M${RM.x0 + dx},${RM.y0} L${dX(fy) + dx},${fy} L${RM.R},${fy}`; };
+const supplyPath = (xs, ceilY) => `M${xs},${RM.oy} L${xs},${ceilY} L${RM.R},${ceilY}`;
+function hguide(spec, id, y, lab, cls, init){ return part(spec, id, sv("g", {}, sln(RM.ox, y, RM.R, y, "g"), stx(RM.ox - 6, y + 5, lab, cls, "end")), init); }
+
+function animOMO(a){
+  const spec = {w: 350, h: 245, svg: [], parts: {}, init: {}, steps: []}, N = spec.svg;
+  rmAxes(N);
+  const xs = a.floor ? 280 : 165, dx = a.d * (a.floor ? 30 : 45);
+  const y1 = a.floor ? RM.yo : dY(xs), x2 = xs + dx, y2 = a.floor ? RM.yo : Math.min(RM.yo, dY(x2));
+  N.push(sln(RM.ox, RM.yd, RM.R, RM.yd, "g"), stx(RM.ox - 6, RM.yd + 5, "i_d", "tb", "end"), sln(RM.ox, RM.yo, RM.R, RM.yo, "g"), stx(RM.ox - 6, RM.yo + 5, "i_oer", "ta", "end"));
+  N.push(spath(demandPath(0), "d"), stx(RM.R - 2, RM.yo - 8, "Rᵈ", "ta", "end"));
+  N.push(spath(supplyPath(xs, RM.yd), "s"), stx(xs + 6, RM.yd + 18, "Rˢ", "tb"));
+  N.push(part(spec, "s2", spath(supplyPath(xs, RM.yd), "s n"), {o: 0}));
+  if (!a.floor) N.push(sln(RM.ox, y1, xs, y1, "g"), stx(RM.ox - 6, y1 + 5, "i*", "", "end"));
+  N.push(sdot(xs, y1));
+  if (!a.floor) N.push(part(spec, "g2", sv("g", {}, sln(RM.ox, y2, x2, y2, "g"), stx(RM.ox - 6, y2 + 5, "i′", "tb", "end")), {o: 0}));
+  N.push(part(spec, "p2", sdot(x2, y2, true), {o: 0}));
+  const buy = a.d > 0;
+  spec.steps = [
+    {cap: a.floor ? "原本：交點已經在需求的水平段（地板 **i_oer**）。" : "原本：供給在 NBR 處垂直，和需求交在 **i***。"},
+    {cap: buy ? "公開市場**買入** → 非借入準備 NBR 增加 → 供給曲線**右移**。" : "公開市場**賣出** → 非借入準備 NBR 減少 → 供給曲線**左移**。", on: {s2: {o: 1, x: dx}}},
+    {cap: a.floor ? "新交點還是在地板上 → **i_ff 不變**。準備金很多時，OMO 動不了利率。" : (buy ? "新交點更低 → **i_ff 下降**到 i′。" : "新交點更高 → **i_ff 上升**到 i′。"), on: {p2: {o: 1}, g2: {o: 1}}},
+    {cap: a.floor ? "這時要升降利率，只能調 **IOER**（把地板整個上下移）。" : "記法：買債＝放錢＝利率降；賣債＝收錢＝利率升。"}];
+  return runAnim(spec, buy ? "公開市場買入如何影響 i_ff" : "公開市場賣出如何影響 i_ff");
+}
+
+function animDisc(a){
+  const spec = {w: 350, h: 245, svg: [], parts: {}, init: {}, steps: []}, N = spec.svg;
+  rmAxes(N);
+  const cut = a.d < 0, xs = a.ceil ? 90 : 165;
+  const dyC = a.ceil ? (cut ? 30 : -10) : (cut ? 30 : -25);
+  const yd2 = RM.yd + dyC;
+  const ex = a.ceil ? dX(RM.yd) : xs, ey = a.ceil ? RM.yd : dY(xs);
+  N.push(sln(RM.ox, RM.yo, RM.R, RM.yo, "g"), stx(RM.ox - 6, RM.yo + 5, "i_oer", "ta", "end"));
+  N.push(spath(demandPath(0), "d"), stx(RM.R - 2, RM.yo - 8, "Rᵈ", "ta", "end"));
+  N.push(sln(RM.ox, RM.yd, RM.R, RM.yd, "g"), stx(RM.ox - 6, RM.yd + 5, "i_d", "tb", "end"));
+  N.push(spath(supplyPath(xs, RM.yd), "s"), stx(RM.R - 2, RM.yd - 8, "Rˢ", "tb", "end"));
+  N.push(part(spec, "c2", sv("g", {}, spath(`M${xs},${RM.yd} L${RM.R},${RM.yd}`, "s n"), stx(RM.ox - 6, RM.yd + 5, "i_d′", "tb", "end")), {o: 0}));
+  N.push(sdot(ex, ey));
+  const nx = a.ceil ? Math.max(xs, dX(yd2)) : xs, ny = a.ceil ? (dX(yd2) >= xs ? yd2 : dY(xs)) : ey;
+  N.push(part(spec, "p2", sdot(nx, ny, true), {o: 0}));
+  spec.steps = [
+    {cap: a.ceil ? "原本：交點在**天花板**上（銀行正在向貼現窗口借款，i_ff＝i_d）。" : "原本：交點在供給的**垂直段**（i_ff 低於貼現率，沒有人去貼現窗口借錢）。"},
+    {cap: `${cut ? "**調降**" : "**調升**"}貼現率 → 供給的水平段（天花板）${cut ? "往下" : "往上"}移。`, on: {c2: {o: 1, y: dyC}}},
+    {cap: a.ceil ? `交點跟著天花板移動 → **i_ff ${cut ? "下降" : "上升"}**。` : "交點還在垂直段，位置沒變 → **i_ff 不變**。", on: {p2: {o: 1}}},
+    {cap: "新版模型：只有交點落在天花板上時，貼現率才會影響 i_ff；平常主要是改變垂直段的長短。"}];
+  return runAnim(spec, `${cut ? "調降" : "調升"}貼現率對 i_ff 的影響`);
+}
+
+function lineX(p, q, r, s){ // intersection of segment p-q with line r-s (infinite lines)
+  const a1 = q[1] - p[1], b1 = p[0] - q[0], c1 = a1 * p[0] + b1 * p[1];
+  const a2 = s[1] - r[1], b2 = r[0] - s[0], c2 = a2 * r[0] + b2 * r[1];
+  const det = a1 * b2 - a2 * b1; return [(c1 * b2 - c2 * b1) / det, (a1 * c2 - a2 * c1) / det];
+}
+function animDiscOld(a){
+  const spec = {w: 350, h: 245, svg: [], parts: {}, init: {}, steps: []}, N = spec.svg;
+  rmAxes(N);
+  const cut = a.d < 0, xs = 130, kink = 175, end = [296, 30];
+  const D1 = [60, 20], D2 = [282, 200];
+  const sup = (dx, dy) => `M${xs + dx},${RM.oy - dy} L${xs + dx},${kink + dy} L${end[0] + dx},${end[1] + dy}`;
+  const tx = cut ? 36 : -30, ty = cut ? 24 : -20;
+  const p1 = lineX(D1, D2, [xs, kink], end), p2 = lineX(D1, D2, [xs + tx, kink + ty], [end[0] + tx, end[1] + ty]);
+  N.push(spath(`M${D1[0]},${D1[1]} L${D2[0]},${D2[1]}`, "d"), stx(D2[0] + 4, D2[1], "Rᵈ", "ta"));
+  N.push(spath(sup(0, 0), "s"), stx(end[0] - 6, end[1] - 6, "Rˢ", "tb", "end"));
+  N.push(sln(RM.ox, kink, xs, kink, "g"), stx(RM.ox - 6, kink + 5, "i_d", "tb", "end"));
+  N.push(part(spec, "s2", spath(`M${xs},${RM.oy - ty} L${xs},${kink} L${end[0]},${end[1]}`, "s n"), {o: 0}));
+  N.push(sln(RM.ox, p1[1], p1[0], p1[1], "g"), stx(RM.ox - 6, p1[1] + 5, "i*", "", "end"), sdot(p1[0], p1[1]));
+  N.push(part(spec, "g2", sv("g", {}, sln(RM.ox, p2[1], p2[0], p2[1], "g"), stx(RM.ox - 6, p2[1] + 5, "i′", "tb", "end"), sdot(p2[0], p2[1], true)), {o: 0}));
+  spec.steps = [
+    {cap: "**舊版模型**：i_ff 高於貼現率後，利差越大銀行借越多，所以供給是**正斜率**。"},
+    {cap: cut ? "**調降**貼現率 → 向聯準會借錢變便宜 → 借入準備增加 → 供給**右移**。" : "**調升**貼現率 → 向聯準會借錢變貴 → 借入準備減少 → 供給**左移**。", on: {s2: {o: 1, x: tx, y: ty}}},
+    {cap: cut ? "新交點更低 → **i_ff 下降**。" : "新交點更高 → **i_ff 上升**。", on: {g2: {o: 1}}},
+    {cap: "這是舊版題庫的答法。新版模型的天花板是水平的，交點不在天花板上時 i_ff 不變。"}];
+  return runAnim(spec, `舊版模型：${cut ? "調降" : "調升"}貼現率`);
+}
+
+function animRR(a){
+  const spec = {w: 350, h: 245, svg: [], parts: {}, init: {}, steps: []}, N = spec.svg;
+  rmAxes(N);
+  const xs = 165, dx = a.d * 32, y1 = dY(xs), y2 = dY(xs - dx), up = a.d > 0;
+  N.push(sln(RM.ox, RM.yd, RM.R, RM.yd, "g"), stx(RM.ox - 6, RM.yd + 5, "i_d", "tb", "end"));
+  N.push(spath(demandPath(0), "d"), stx(RM.R - 2, RM.yo - 8, "Rᵈ", "ta", "end"));
+  N.push(part(spec, "d2", spath(demandPath(0), "d n"), {o: 0}));
+  N.push(spath(supplyPath(xs, RM.yd), "s"), stx(RM.R - 2, RM.yd - 8, "Rˢ", "tb", "end"));
+  N.push(sln(RM.ox, y1, xs, y1, "g"), stx(RM.ox - 6, y1 + 5, "i*", "", "end"), sdot(xs, y1));
+  N.push(part(spec, "g2", sv("g", {}, sln(RM.ox, y2, xs, y2, "g"), stx(RM.ox - 6, y2 + 5, "i′", "tb", "end"), sdot(xs, y2, true)), {o: 0}));
+  spec.steps = [
+    {cap: "原本：準備金需求＝法定準備＋超額準備，和供給交在 **i***。"},
+    {cap: up ? "**提高**法定準備率 → 同樣存款要多留準備 → 需求曲線**右移**。" : "**降低**法定準備率 → 要留的準備變少 → 需求曲線**左移**。", on: {d2: {o: 1, x: dx}}},
+    {cap: up ? "新交點更高 → **i_ff 上升**。" : "新交點更低 → **i_ff 下降**。", on: {g2: {o: 1}}},
+    {cap: up ? "同時：乘數 m 下降 → 貨幣供給減少。法定準備率動的是**需求**，不是供給。" : "同時：乘數 m 上升 → 貨幣供給增加。法定準備率動的是**需求**，不是供給。"}];
+  return runAnim(spec, `${up ? "提高" : "降低"}法定準備率`);
+}
+
+function animIOER(a){
+  const spec = {w: 350, h: 245, svg: [], parts: {}, init: {}, steps: []}, N = spec.svg;
+  rmAxes(N);
+  const up = a.d > 0, dy = up ? -32 : 20, fl = a.floor !== false, xs = fl ? 280 : 150;
+  const y1 = fl ? RM.yo : dY(xs), fy2 = RM.yo + dy;
+  N.push(sln(RM.ox, RM.yd, RM.R, RM.yd, "g"), stx(RM.ox - 6, RM.yd + 5, "i_d", "tb", "end"));
+  N.push(spath(demandPath(0), "d"), stx(RM.R - 2, RM.yo - 8, "Rᵈ", "ta", "end"));
+  N.push(stx(RM.ox - 6, RM.yo + 5, "i_oer", "ta", "end"));
+  N.push(part(spec, "d2", sv("g", {}, spath(demandPath(0, fy2), "d n"), stx(RM.ox - 6, fy2 + 5, "i_oer′", "ta", "end")), {o: 0}));
+  N.push(spath(supplyPath(xs, RM.yd), "s"), stx(RM.R - 2, RM.yd - 8, "Rˢ", "tb", "end"));
+  N.push(sdot(xs, y1));
+  N.push(part(spec, "p2", sdot(xs, fl ? fy2 : y1, true), {o: 0}));
+  spec.steps = [
+    {cap: fl ? "原本：準備金很多，交點落在需求的**水平段**（地板 i_oer）。" : "原本：交點在需求的**斜率段**，i_ff 高於 i_oer。"},
+    {cap: `${up ? "**調升**" : "**調降**"} IOER → 需求的水平段（地板）${up ? "往上" : "往下"}移。`, on: {d2: {o: 1}}},
+    {cap: fl ? `交點跟著地板移動 → **i_ff ${up ? "上升" : "下降"}**，幅度和 IOER 一樣（1:1）。` : "交點還在斜率段，沒有受影響 → **i_ff 不變**。", on: {p2: {o: 1}}},
+    {cap: "2008 年後準備金極多、交點長期在地板，所以 IOER 成為升息的主力工具。"}];
+  return runAnim(spec, `${up ? "調升" : "調降"} IOER`);
+}
+
+/* ---------- bars: monetary base ---------- */
+function barSet(spec, N, items, base, unit){
+  // items: [{id,label,x,cls}] ; bars are drawn at +unit height and scaled with s (value/100)
+  items.forEach(it => {
+    N.push(stx(it.x + 28, base + unit + 46, it.label, "", "middle", 14));
+    const up = part(spec, it.id + "u", sv("rect", {x: it.x, y: base - unit, width: 56, height: unit, class: it.cls, style: "transform-origin:center bottom;transform-box:fill-box"}), {s: 0});
+    const dn = part(spec, it.id + "d", sv("rect", {x: it.x, y: base, width: 56, height: unit, class: it.cls, style: "transform-origin:center top;transform-box:fill-box"}), {s: 0});
+    N.push(up, dn, part(spec, it.id + "t", stx(it.x + 28, base - unit - 10, "0", "", "middle", 15), {t: "0"}));
+  });
+}
+const barOn = (id, v, base, unit) => ({[id + "u"]: {s: Math.max(0, v) / 100}, [id + "d"]: {s: Math.max(0, -v) / 100}, [id + "t"]: {t: (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v), y: v < 0 ? unit + unit * Math.abs(v) / 100 + 28 : unit - unit * v / 100}});
+function animBase(a){
+  const spec = {w: 350, h: 268, svg: [], parts: {}, init: {}, steps: []}, N = spec.svg;
+  const base = 130, unit = 70;
+  N.push(sln(20, base, 330, base, "ax"));
+  barSet(spec, N, [{id: "R", label: "準備金 R", x: 40, cls: "bar1"}, {id: "C", label: "通貨 C", x: 147, cls: "bar2"}, {id: "M", label: "基礎貨幣 MB", x: 254, cls: "bar3"}], base, unit);
+  for (const id of ["R", "C", "M"]) spec.init[id + "t"] = {t: "0", y: unit};
+  const E = {
+    buy_bank: "聯準會向銀行買 $100 債券，款項存進銀行在聯準會的帳戶。",
+    sell: "聯準會賣 $100 債券給銀行，銀行用準備金付款。",
+    buy_cash: "聯準會向個人買 $100 債券，對方把支票**兌成現金**。",
+    sell_cash: "個人用 $100 現金向聯準會買債券。",
+    withdraw: "民眾從銀行帳戶**提領** $100 現金。",
+    deposit: "民眾把 $100 現金**存進**銀行。",
+    loan: "央行貸款 $100 給銀行（貼現貸款／墊款），直接撥進準備金帳戶。",
+    repay: "央行收回先前貸給銀行的 $100。"};
+  const R = a.dR * 100, C = a.dC * 100, M = R + C;
+  const word = (v, s) => v > 0 ? `${s} **+$100**` : v < 0 ? `${s} **−$100**` : `${s} **不變**`;
+  if (a.ev === "buy_both"){
+    spec.steps = [
+      {cap: "聯準會買 $100 債券。結果要看賣方拿到錢後怎麼處理。"},
+      {cap: "情況一：賣方把錢**存進銀行** → 準備金 R **+$100**。", on: barOn("R", 100, base, unit)},
+      {cap: "基礎貨幣 MB＝C＋R → **+$100**。", on: barOn("M", 100, base, unit)},
+      {cap: "情況二：賣方把支票**兌成現金** → R 不變，通貨 C **+$100**。", on: Object.assign({}, barOn("R", 0, base, unit), barOn("C", 100, base, unit))},
+      {cap: "MB 一樣 **+$100**。結論：對 MB 的影響確定，對 R 的影響不確定。", on: barOn("M", 100, base, unit)}];
+  } else {
+    spec.steps = [
+      {cap: E[a.ev] || "交易發生。"},
+      {cap: word(R, "準備金 R") + "。", on: barOn("R", R, base, unit)},
+      {cap: word(C, "通貨 C") + "。", on: barOn("C", C, base, unit)},
+      {cap: `基礎貨幣 MB＝C＋R → ${M > 0 ? "**+$100**" : M < 0 ? "**−$100**" : "**不變**（只是 R 和 C 互換）"}。`, on: barOn("M", M, base, unit)}];
+  }
+  return runAnim(spec, "準備金、通貨與基礎貨幣怎麼變");
+}
+
+/* ---------- deposit creation cascade ---------- */
+function animCascade(a){
+  const spec = {w: 350, h: 260, svg: [], parts: {}, init: {}, steps: []}, N = spec.svg;
+  const rr = a.rr, dR = a.dR, s = a.s || 1, base = 185, k = 8, bw = 28, gap = 8, maxH = 130;
+  const word = s > 0 ? "增加" : "減少", sg = s > 0 ? "+" : "−";
+  N.push(sln(14, base, 336, base, "ax"));
+  for (let j = 0; j < k; j++){
+    const v = dR * Math.pow(1 - rr, j), h = maxH * Math.pow(1 - rr, j), x = 20 + j * (bw + gap);
+    N.push(part(spec, "b" + j, sv("rect", {x, y: base - h, width: bw, height: h, class: j ? "bar2" : "bar1", style: "transform-origin:center bottom;transform-box:fill-box"}), {s: 0}));
+    N.push(part(spec, "v" + j, stx(x + bw / 2, base - h - 6, j < 4 ? fmt(Math.round(v * 10) / 10) : "", "tm", "middle", 11), {o: 0}));
+    N.push(stx(x + bw / 2, base + 16, "ABCDEFGH"[j], "tm", "middle", 12));
+  }
+  N.push(part(spec, "dots", stx(20 + k * (bw + gap), base - 20, "…", "", "start", 20), {o: 0}));
+  N.push(part(spec, "sum", stx(175, 236, "", "ta", "middle", 17), {t: ""}));
+  const tot = dR / rr, show = (from, to) => { const o = {}; for (let j = from; j < to; j++){ o["b" + j] = {s: 1}; o["v" + j] = {o: 1}; } return o; };
+  const acc = m => { let t = 0; for (let j = 0; j < m; j++) t += dR * Math.pow(1 - rr, j); return t; };
+  spec.steps = [
+    {cap: `${a.ex ? `（以 rr＝${fmt(rr * 100)}%、ΔR＝$${fmt(dR)} 為例）` : ""}準備金 ${sg}$${fmt(dR)} 進到 A 銀行，A 的存款${word} $${fmt(dR)}。`, on: Object.assign(show(0, 1), {sum: {t: `ΔD 累計 ${sg}$${fmt(acc(1))}`}})},
+    {cap: `A 留 ${fmt(rr * 100)}% 當準備，貸出 ${fmt((1 - rr) * 100)}%＝$${fmt(dR * (1 - rr))}，變成 B 的存款。`, on: Object.assign(show(1, 2), {sum: {t: `ΔD 累計 ${sg}$${fmt(acc(2))}`}})},
+    {cap: "B 再留準備、貸出剩下的，變成 C 的存款……一棒接一棒。", on: Object.assign(show(2, 4), {sum: {t: `ΔD 累計 ${sg}$${fmt(acc(4))}`}})},
+    {cap: "每一棒都比前一棒小，因為每家都要留一部分準備。", on: Object.assign(show(4, k), {dots: {o: 1}, sum: {t: `ΔD 累計 ${sg}$${fmt(acc(k))}…`}})},
+    {cap: `全部加總：ΔD＝ΔR × 1/rr＝$${fmt(dR)} × ${fmt(1 / rr)}＝**${sg}$${fmt(tot)}**（簡單存款乘數＝1/rr＝${fmt(1 / rr)}）。`, on: {sum: {t: `ΔD＝${sg}$${fmt(tot)}`}}}];
+  return runAnim(spec, "多倍存款創造");
+}
+
+/* ---------- money multiplier ---------- */
+function animMult(a){
+  const spec = {w: 350, h: 250, svg: [], parts: {}, init: {}, steps: []}, N = spec.svg;
+  const p0 = {rr: .10, c: .40, e: a.v === "e" && a.d < 0 ? .10 : 0}, p1 = Object.assign({}, p0);
+  const step = {rr: .05, c: .10, e: .10}[a.v]; p1[a.v] = Math.round((p0[a.v] + a.d * step) * 100) / 100;
+  const m = p => (1 + p.c) / (p.rr + p.e + p.c), m0 = m(p0), m1 = m(p1);
+  const name = {rr: "法定準備率 rr", c: "通貨比率 c", e: "超額準備比率 e"}[a.v];
+  const f = p => `m＝(1＋${p.c})／(${p.rr}＋${p.e}＋${p.c})`;
+  N.push(stx(175, 30, "m＝(1＋c)／(rr＋e＋c)", "ta", "middle", 17));
+  N.push(part(spec, "f", stx(175, 62, f(p0) + `＝${m0.toFixed(2)}`, "", "middle", 15), {t: f(p0) + `＝${m0.toFixed(2)}`}));
+  const base = 215, sc = 30;
+  N.push(sln(40, base, 310, base, "ax"));
+  N.push(sv("rect", {x: 70, y: base - m0 * sc, width: 70, height: m0 * sc, class: "bar2"}), stx(105, base + 20, "原本 M", "tm", "middle"), stx(105, base - m0 * sc - 8, `${m0.toFixed(2)}×MB`, "", "middle", 14));
+  N.push(part(spec, "b2", sv("rect", {x: 210, y: base - m1 * sc, width: 70, height: m1 * sc, class: "bar1", style: "transform-origin:center bottom;transform-box:fill-box"}), {s: 0}));
+  N.push(part(spec, "t2", sv("g", {}, stx(245, base + 20, "之後 M", "tm", "middle"), stx(245, base - m1 * sc - 8, `${m1.toFixed(2)}×MB`, "", "middle", 14)), {o: 0}));
+  const upM = m1 > m0;
+  spec.steps = [
+    {cap: `以 rr＝${p0.rr}、c＝${p0.c}、e＝${p0.e} 為例，乘數 m＝${m0.toFixed(2)}。`},
+    {cap: `${name}${a.d > 0 ? "**上升**" : "**下降**"}到 ${p1[a.v]}。`, on: {f: {t: f(p1) + "＝?"}}},
+    {cap: `重新代入：m＝${m1.toFixed(2)}，乘數${upM ? "**變大**" : "**變小**"}。`, on: {f: {t: f(p1) + `＝${m1.toFixed(2)}`}}},
+    {cap: `基礎貨幣不變時，M＝m×MB → 貨幣供給${upM ? "**增加**" : "**減少**"}。` + (a.v === "c" ? "（錢變成通貨就不會被乘數放大。）" : a.v === "e" ? "（銀行把錢囤成超額準備，就不會貸出去。）" : ""), on: {b2: {s: 1}, t2: {o: 1}}}];
+  return runAnim(spec, `${name}變動對乘數的影響`);
+}
+
+/* ---------- defensive operations ---------- */
+function animDef(a){
+  const spec = {w: 350, h: 262, svg: [], parts: {}, init: {}, steps: []}, N = spec.svg;
+  const base = 125, unit = 70;
+  N.push(sln(20, base, 330, base, "ax"));
+  barSet(spec, N, [{id: "A", label: "干擾", x: 40, cls: "bar2"}, {id: "B", label: "聯準會操作", x: 147, cls: "bar3"}, {id: "C", label: "準備金淨變動", x: 254, cls: "bar1"}], base, unit);
+  for (const id of ["A", "B", "C"]) spec.init[id + "t"] = {t: "0", y: unit};
+  const effR = a.ev === "float" ? a.d : -a.d;            // effect on reserves
+  const evTxt = {float: a.d > 0 ? "天氣差、支票交換變慢 → **在途資金增加**" : "天氣好、支票交換變快 → **在途資金減少**",
+    treasury: a.d > 0 ? "**財政部在聯準會的存款增加**（錢從銀行流到財政部帳戶）" : "**財政部在聯準會的存款減少**（錢回到銀行）",
+    currency: a.d > 0 ? "民眾**多持有現金**（從銀行提款）" : "民眾**少持有現金**（把現金存回銀行）"}[a.ev];
+  spec.steps = [
+    {cap: evTxt + "。"},
+    {cap: `這會讓準備金暫時${effR > 0 ? "**增加**" : "**減少**"}。`, on: barOn("A", effR * 100, base, unit)},
+    {cap: `聯準會做**防禦性**公開市場${effR > 0 ? "**賣出**（抽回準備金，例如附賣回／配對買賣）" : "**買入**（注入準備金，例如附買回）"}。`, on: barOn("B", -effR * 100, base, unit)},
+    {cap: "兩者抵銷，準備金淨變動＝0。防禦性操作的目的就是抵銷這類暫時干擾。", on: barOn("C", 0, base, unit)}];
+  return runAnim(spec, "防禦性公開市場操作");
+}
+
+/* ---------- Taylor rule ---------- */
+function animTaylor(a){
+  const spec = {w: 350, h: 250, svg: [], parts: {}, init: {}, steps: []}, N = spec.svg;
+  const t1 = a.pi, t2 = a.r, t3 = (a.pi - a.pt) / 2, t4 = a.gap / 2, tot = t1 + t2 + t3 + t4;
+  const rows = [["π", t1], ["＋ r*", t2], ["＋ ½(π−π*)", t3], ["＋ ½ 缺口", t4]];
+  N.push(stx(175, 24, `π＝${a.pi}%、r*＝${a.r}%、π*＝${a.pt}%、缺口＝${a.gap > 0 ? "+" : ""}${a.gap}%`, "tm", "middle", 13));
+  const X0 = 170, sc = 18; let acc = 0;
+  N.push(sln(X0, 36, X0, 196, "g"), stx(X0, 206, "0", "tm", "middle", 11));
+  rows.forEach(([lab, v], j) => {
+    const y = 44 + j * 36, x = X0 + Math.min(acc, acc + v) * sc, w = Math.max(2, Math.abs(v) * sc);
+    N.push(part(spec, "r" + j, sv("g", {}, stx(12, y + 17, lab, "", "start", 14), stx(150, y + 17, `${v > 0 ? "+" : v < 0 ? "−" : ""}${fmt(Math.abs(v))}%`, v < 0 ? "tb" : "ta", "end", 14), sv("rect", {x, y, width: w, height: 24, class: v < 0 ? "bar3" : j ? "bar2" : "bar1"})), {o: 0}));
+    acc += v;
+  });
+  N.push(part(spec, "tot", stx(175, 236, `i_ff＝${fmt(tot)}%`, "ta", "middle", 20), {o: 0}));
+  spec.steps = [
+    {cap: "泰勒法則：i_ff＝π＋r*＋½(π−π*)＋½(產出缺口)。先放通膨 π。", on: {r0: {o: 1}}},
+    {cap: `加上均衡實質利率 r*＝${a.r}%。`, on: {r1: {o: 1}}},
+    {cap: `通膨缺口：½(${a.pi}−${a.pt})＝${fmt(t3)}%。`, on: {r2: {o: 1}}},
+    {cap: `產出缺口：½(${a.gap})＝${fmt(t4)}%。`, on: {r3: {o: 1}}},
+    {cap: `加總：i_ff＝**${fmt(tot)}%**。`, on: {tot: {o: 1}}}];
+  return runAnim(spec, "泰勒法則一步一步算");
+}
+function animTPrin(){
+  const spec = {w: 350, h: 272, svg: [], parts: {}, init: {}, steps: []}, N = spec.svg;
+  const base = 150, unit = 60;
+  N.push(sln(20, base, 330, base, "ax"));
+  barSet(spec, N, [{id: "P", label: "通膨 π", x: 40, cls: "bar2"}, {id: "I", label: "名目利率 i", x: 147, cls: "bar3"}, {id: "R", label: "實質利率", x: 254, cls: "bar1"}], base, unit);
+  for (const id of ["P", "I", "R"]) spec.init[id + "t"] = {t: "0", y: unit};
+  const bo = (id, v) => { const o = barOn(id, v, base, unit); o[id + "t"].t = (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v / 100); return o; };
+  spec.steps = [
+    {cap: "通膨上升 **1** 個百分點。", on: bo("P", 100)},
+    {cap: "泰勒原則：名目利率要升**超過** 1 點（泰勒法則是 1.5 點）。", on: bo("I", 150)},
+    {cap: "實質利率＝名目 − 通膨＝1.5 − 1＝**+0.5** → 真的緊縮。", on: bo("R", 50)},
+    {cap: "如果只升 0.5 點：實質利率 **−0.5** → 政策反而太寬鬆（1970 年代大通膨）。", on: Object.assign(bo("I", 50), bo("R", -50))}];
+  return runAnim(spec, "泰勒原則");
+}
+
+/* ---------- reserves vs interest-rate targeting ---------- */
+function animTC(a){
+  const spec = {w: 350, h: 245, svg: [], parts: {}, init: {}, steps: []}, N = spec.svg;
+  rmAxes(N);
+  const rate = a.w === "rate", xs = 175, iy = 110, sh = 38;
+  const Dp = dx => `M${80 + dx},30 L${270 + dx},${30 + 190 * .85}`;
+  const yAt = dx => 30 + (xs - 80 - dx) * .85, xAt = dx => 80 + dx + (iy - 30) / .85;
+  if (rate) N.push(spath(`M${RM.ox},${iy} L${RM.R},${iy}`, "s"), stx(RM.ox - 6, iy + 5, "i*", "tb", "end"));
+  else N.push(spath(`M${xs},${RM.oy} L${xs},${RM.top + 6}`, "s"), stx(xs, RM.oy + 20, "NBR*", "tb", "middle"));
+  N.push(spath(Dp(0), "d"));
+  N.push(part(spec, "dA", spath(Dp(0), "d n"), {o: 0}), part(spec, "dB", spath(Dp(0), "d n"), {o: 0}));
+  if (rate){
+    N.push(sdot(xAt(0), iy));
+    N.push(part(spec, "pA", sv("g", {}, sln(xAt(sh), iy, xAt(sh), RM.oy, "g"), sdot(xAt(sh), iy, true), stx(xAt(sh), RM.oy + 20, "NBR″", "tm", "middle")), {o: 0}));
+    N.push(part(spec, "pB", sv("g", {}, sln(xAt(-sh), iy, xAt(-sh), RM.oy, "g"), sdot(xAt(-sh), iy, true), stx(xAt(-sh), RM.oy + 20, "NBR′", "tm", "middle")), {o: 0}));
+  } else {
+    N.push(sdot(xs, yAt(0)));
+    N.push(part(spec, "pA", sv("g", {}, sln(RM.ox, yAt(sh), xs, yAt(sh), "g"), sdot(xs, yAt(sh), true), stx(RM.ox - 6, yAt(sh) + 5, "i″", "tb", "end")), {o: 0}));
+    N.push(part(spec, "pB", sv("g", {}, sln(RM.ox, yAt(-sh), xs, yAt(-sh), "g"), sdot(xs, yAt(-sh), true), stx(RM.ox - 6, yAt(-sh) + 5, "i′", "tb", "end")), {o: 0}));
+  }
+  spec.steps = [
+    {cap: rate ? "聯準會把利率**釘在 i***（供給在 i* 變成水平）。" : "聯準會把非借入準備**釘在 NBR***（供給垂直）。"},
+    {cap: "準備金需求意外**增加**，需求曲線右移……", on: {dA: {o: 1, x: sh}, pA: {o: 1}}},
+    {cap: "……下一期又意外**減少**，需求曲線左移。", on: {dB: {o: 1, x: -sh}, pB: {o: 1}}},
+    {cap: rate ? "利率守住了，但準備金必須在 **NBR′ 和 NBR″** 之間跟著調整。" : "準備金守住了，但利率會在 **i′ 和 i″** 之間波動。"},
+    {cap: a.w === "both" ? "兩個目標只能二選一：釘準備金就放任利率波動，釘利率就放任準備金波動。" : "兩個目標只能二選一。多數央行選擇釘短期利率（可即時觀察、能精確控制）。"}];
+  return runAnim(spec, rate ? "釘住利率時準備金會波動" : "釘住準備金時利率會波動");
+}
+
+const ANIM_FN = {omo: animOMO, disc: animDisc, discOld: animDiscOld, rr: animRR, ioer: animIOER, base: animBase, cas: animCascade, mult: animMult, def: animDef, taylor: animTaylor, tprin: animTPrin, tc: animTC};
+function animFor(ch, n){
+  const a = ANIM[`${ch}-${n}`]; if (!a || !ANIM_FN[a.t]) return null;
+  try { return ANIM_FN[a.t](a); } catch (e) { console.error("anim", ch, n, e); return null; }
 }
 
 /* ---------- quiz ---------- */
@@ -504,7 +884,7 @@ function wrongItem(ch,n,choice,lazy){
     termBox(ctx)
   );
   if (lazy){
-    const btn = el("button",{class:"ghost", text:"看中文解析", onclick:()=>{ btn.replaceWith(explanationBox(ch,n,choice)); }});
+    const btn = el("button",{class:"ghost", text: ANIM[`${ch}-${n}`] ? "看中文解析＋動畫圖解" : "看中文解析", onclick:()=>{ btn.replaceWith(explanationBox(ch,n,choice)); }});
     body.append(btn);
   } else body.append(explanationBox(ch,n,choice));
   return body;
@@ -600,6 +980,7 @@ function eggShelf(){
       : el("div",{class:"egg-thumb locked"}, el("span",{class:"num",text:`${e.p}%`}), el("span",{class:"small",text:"完成後解鎖"})))));
 }
 const CHANGELOG = [
+  ["2026-12-20","v7","訂正與解析加入「動畫圖解」：約 200 題（準備金市場、四大工具、T 帳戶與基礎貨幣、存款創造、乘數、防禦性操作、泰勒法則等）附會動的分步驟圖，可播放、上一步、下一步。"],
   ["2026-12-20","v6","作答時可以按「← 上一題」回去看前面的題目、選項與解析（已作答的題目維持原本的答案）。"],
   ["2026-12-20","v5","老師補充 93 題重寫選項：正解不再明顯最長，干擾選項加上同樣具體、看似合理的說明；組合題改成把 (a)(b)(c) 放進題幹；中文全翻譯同步更新。"],
   ["2026-12-20","v4","重點複習全面改版：每章開頭加「一分鐘速記」，補上 20 多張手機版圖解（準備金市場、四大工具移動曲線、舊版供給曲線、走廊系統、T 帳戶、存款創造瀑布、乘數漏出、QE 悖論、聯準會組織、傳導鏈、釘準備金或釘利率、泡沫循環、平均通膨目標、逆景氣資本緩衝），加入比較表與「考點與陷阱」。"],
